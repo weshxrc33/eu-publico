@@ -1,0 +1,35 @@
+// Dll : Assembly-CSharp.dll
+// Namespace: COW.GamePlay
+public static class CDPBFKLCNNF // TypeDefIndex: 37822
+{
+
+	// Methods
+
+	// RVA: 0x6D88798 Offset: 0x6D88798 VA: 0x6D88798
+	public static Vector2 FAGPJFKEJJI(float COAEPCNOMMO, Vector2 GHMEEJGJICM, Vector2 DLAJNLJFIFI, Vector2 JGGMDIKJENP, Vector2 GEOJEKPANHO) { }
+
+	// RVA: 0x6D88874 Offset: 0x6D88874 VA: 0x6D88874
+	private static Vector2 CNDKBEENBKK(float COAEPCNOMMO, Vector2 GHMEEJGJICM, Vector2 DLAJNLJFIFI, Vector2 JGGMDIKJENP, Vector2 GEOJEKPANHO) { }
+
+	[IDTag(0)]
+	// RVA: 0x6D88988 Offset: 0x6D88988 VA: 0x6D88988
+	public static void CPPKKBIBCGP(ref Vector3[] CNHKMMFNBJG, Vector3 GHMEEJGJICM, Vector3 DLAJNLJFIFI, Vector3 JGGMDIKJENP) { }
+
+	[IDTag(1)]
+	// RVA: 0x6D88CA0 Offset: 0x6D88CA0 VA: 0x6D88CA0
+	public static void CPPKKBIBCGP(ref Vector3[] CNHKMMFNBJG, Vector3 GHMEEJGJICM, Vector3 DLAJNLJFIFI, Vector3 JGGMDIKJENP, Vector3 GEOJEKPANHO) { }
+
+	[IDTag(0)]
+	// RVA: 0x6D88B84 Offset: 0x6D88B84 VA: 0x6D88B84
+	public static Vector3 GIFOOGIMBGO(float COAEPCNOMMO, Vector3 GHMEEJGJICM, Vector3 DLAJNLJFIFI, Vector3 JGGMDIKJENP) { }
+
+	[IDTag(1)]
+	// RVA: 0x6D88E0C Offset: 0x6D88E0C VA: 0x6D88E0C
+	public static Vector3 GIFOOGIMBGO(float COAEPCNOMMO, Vector3 GHMEEJGJICM, Vector3 DLAJNLJFIFI, Vector3 JGGMDIKJENP, Vector3 GEOJEKPANHO) { }
+
+	// RVA: 0x6D88F7C Offset: 0x6D88F7C VA: 0x6D88F7C
+	private static int BJCOIKJEPMN(int FJCKLDBILCH) { }
+
+	// RVA: 0x6D89014 Offset: 0x6D89014 VA: 0x6D89014
+	private static int BCDEIMEDMEJ(int FJCKLDBILCH, int ONJOKPBMOHM) { }
+}

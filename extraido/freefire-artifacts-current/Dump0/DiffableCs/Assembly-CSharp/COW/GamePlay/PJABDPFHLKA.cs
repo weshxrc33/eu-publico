@@ -1,0 +1,69 @@
+// Dll : Assembly-CSharp.dll
+// Namespace: COW.GamePlay
+internal class PJABDPFHLKA // TypeDefIndex: 34449
+{
+
+	// Fields
+	protected JADJEHLMHDI FDBEAAIKACM; // 0x10
+	protected GDELEAEDAFN PGEDGJKIKCH; // 0x18
+	protected bool HEKEABDKNKD; // 0x20
+	protected float BPDFKCPFMMM; // 0x24
+	private JMGPNDPMAHI PMAHLLPBCOD; // 0x28
+	public bool NLCFFNDPFMK; // 0x30
+
+	// Properties
+	public bool DODBPINGFEF { get; }
+	public float KPKGOGIDLKD { get; }
+	public JADJEHLMHDI PBOCCFHCAPB { get; }
+	public GDELEAEDAFN IDAHDAPBFMC { get; }
+
+	// Methods
+
+	// RVA: 0x5EBF2E4 Offset: 0x5EBF2E4 VA: 0x5EBF2E4
+	public bool EAGPCJCBKMN() { }
+
+	// RVA: 0x5EBF344 Offset: 0x5EBF344 VA: 0x5EBF344
+	public float MFHPJGNOAMD() { }
+
+	// RVA: 0x5EBF3A4 Offset: 0x5EBF3A4 VA: 0x5EBF3A4
+	public void .ctor() { }
+
+	// RVA: 0x5EBF4E4 Offset: 0x5EBF4E4 VA: 0x5EBF4E4
+	public JADJEHLMHDI KCKJJMLABCE() { }
+
+	// RVA: 0x5EBF544 Offset: 0x5EBF544 VA: 0x5EBF544
+	public GDELEAEDAFN ABNLOHALLNI() { }
+
+	// RVA: 0x5EBF5A4 Offset: 0x5EBF5A4 VA: 0x5EBF5A4 Slot: 4
+	public virtual CGEGEIMEKKH GHDBHOMCCGL(uint PMAJHHBFNPE) { }
+
+	// RVA: 0x5EBF604 Offset: 0x5EBF604 VA: 0x5EBF604 Slot: 5
+	public virtual IPEKGJBDACB FEDJLFHCHFO(uint EEFPBHLJBCK) { }
+
+	// RVA: 0x5EBF664 Offset: 0x5EBF664 VA: 0x5EBF664
+	public JADJEHLMHDI EILOMIHBGGK(uint PMAJHHBFNPE) { }
+
+	// RVA: 0x5EBFD2C Offset: 0x5EBFD2C VA: 0x5EBFD2C
+	public GDELEAEDAFN PJPKJOCENLK(uint EEFPBHLJBCK) { }
+
+	// RVA: 0x5EC0988 Offset: 0x5EC0988 VA: 0x5EC0988 Slot: 6
+	public virtual void PBJJDBLNOCK(float JGPEBEGNBGC, float JFNNEFJACOK) { }
+
+	// RVA: 0x5EC0A00 Offset: 0x5EC0A00 VA: 0x5EC0A00
+	public void CHJPGMPAOKH(DOFAAIGMHHK EAGECFPGCCI) { }
+
+	// RVA: 0x5EC0D40 Offset: 0x5EC0D40 VA: 0x5EC0D40
+	public void JONFNHEMFNP(MOBLCBIEODJ EAGECFPGCCI) { }
+
+	// RVA: 0x5EC0EB0 Offset: 0x5EC0EB0 VA: 0x5EC0EB0 Slot: 7
+	public virtual void PLCMIBMCODO(HNDMKLFPINM EAGECFPGCCI) { }
+
+	// RVA: 0x5EC0F6C Offset: 0x5EC0F6C VA: 0x5EC0F6C
+	public void GOOFPDFOOIL(DKDPMKHCAOE EAGECFPGCCI) { }
+
+	// RVA: 0x5EC10B0 Offset: 0x5EC10B0 VA: 0x5EC10B0 Slot: 8
+	public virtual void NOJDBGKGAEE() { }
+
+	// RVA: 0x5EC1188 Offset: 0x5EC1188 VA: 0x5EC1188
+	public JMGPNDPMAHI CEPBMGDKGFG() { }
+}

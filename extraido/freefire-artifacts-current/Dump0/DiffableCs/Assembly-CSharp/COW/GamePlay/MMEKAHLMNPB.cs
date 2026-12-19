@@ -1,0 +1,71 @@
+// Dll : Assembly-CSharp.dll
+// Namespace: COW.GamePlay
+internal class MMEKAHLMNPB : OIMHMHBKIHL // TypeDefIndex: 35123
+{
+
+	// Fields
+	public const float HLNDGICJHJJ = 0.3;
+	protected List<JNHPMNJDKEN> IFOBNILAFJI; // 0x20
+	protected JNHPMNJDKEN IEFKFCPGDGH; // 0x28
+	protected bool GGAOBIHNCCB; // 0x30
+	private bool DLGENJHOONJ; // 0x31
+	private bool ELCPGBKLJKK; // 0x32
+	private Player GKBDLOODOMN; // 0x38
+	private Vector3 EDFNKLJIIHN; // 0x40
+
+	// Methods
+
+	// RVA: 0x6164B44 Offset: 0x6164B44 VA: 0x6164B44
+	public void .ctor(LLKBKJNHFAO GFAPOPBAAMJ) { }
+
+	// RVA: 0x6169018 Offset: 0x6169018 VA: 0x6169018 Slot: 17
+	protected virtual void LOCIJNGKDEP() { }
+
+	// RVA: 0x6169140 Offset: 0x6169140 VA: 0x6169140
+	private Player NEFHHPMPJPJ(JNHPMNJDKEN BPNJIGOPLNB) { }
+
+	// RVA: 0x6169400 Offset: 0x6169400 VA: 0x6169400
+	protected bool HEALMALPPLG(Vector3 IPEIHOPGCMG, JNHPMNJDKEN BPNJIGOPLNB) { }
+
+	// RVA: 0x6169640 Offset: 0x6169640 VA: 0x6169640
+	public static float KDKNELPFIGO() { }
+
+	// RVA: 0x6165574 Offset: 0x6165574 VA: 0x6165574 Slot: 6
+	protected override void BFODAONHCMP() { }
+
+	// RVA: 0x616978C Offset: 0x616978C VA: 0x616978C Slot: 18
+	public virtual void AILMANIELEA() { }
+
+	// RVA: 0x616B850 Offset: 0x616B850 VA: 0x616B850
+	private void NBNIFEIGEAK(JNHPMNJDKEN IEFKFCPGDGH, List<JNHPMNJDKEN> JNOMLIIAIIB) { }
+
+	// RVA: 0x616B13C Offset: 0x616B13C VA: 0x616B13C
+	private void CINDAMGIKIM(JNHPMNJDKEN IEFKFCPGDGH, List<JNHPMNJDKEN> JNOMLIIAIIB, List<JNHPMNJDKEN> PIDGNFCBEJN, bool PABNOCMJJBD = false) { }
+
+	// RVA: 0x616C3D8 Offset: 0x616C3D8 VA: 0x616C3D8 Slot: 16
+	public override JNHPMNJDKEN KLJIHCJNJBO() { }
+
+	// RVA: 0x616C448 Offset: 0x616C448 VA: 0x616C448 Slot: 19
+	protected virtual GameObject AMGMMFKDAOJ() { }
+
+	// RVA: 0x616A56C Offset: 0x616A56C VA: 0x616A56C
+	public bool EPKKNLCIBGO(ref JNHPMNJDKEN IEFKFCPGDGH, float MDHDNMJDNPC, Vector3 NOJEHJDNOAN, bool FLDBLPKPIAA = false, bool EKNFLCJNFLC = false, bool ABCKMJDHFMA = false) { }
+
+	// RVA: 0x616B6B0 Offset: 0x616B6B0 VA: 0x616B6B0
+	protected void DBHKLBCNNBI(List<JNHPMNJDKEN> IEFKFCPGDGH) { }
+
+	// RVA: 0x616C4B8 Offset: 0x616C4B8 VA: 0x616C4B8 Slot: 20
+	protected virtual void KGFPDMPEJAM(JNHPMNJDKEN IEFKFCPGDGH, Vector3 BOHHPCALIDA) { }
+
+	// RVA: 0x616BB08 Offset: 0x616BB08 VA: 0x616BB08
+	private LevelDWShield DOHFALKGFHI(List<JNHPMNJDKEN> AHBJELOJBPC, JNHPMNJDKEN IEFKFCPGDGH) { }
+
+	// RVA: 0x616C0CC Offset: 0x616C0CC VA: 0x616C0CC
+	private WeaponShield JNDLJBJNPLH(List<JNHPMNJDKEN> AHBJELOJBPC, ref JNHPMNJDKEN JCGNOPNBDHM) { }
+
+	// RVA: 0x616CAF4 Offset: 0x616CAF4 VA: 0x616CAF4
+	public void <>iFixBaseProxy_BFODAONHCMP() { }
+
+	// RVA: 0x616CAFC Offset: 0x616CAFC VA: 0x616CAFC
+	public JNHPMNJDKEN <>iFixBaseProxy_KLJIHCJNJBO() { }
+}

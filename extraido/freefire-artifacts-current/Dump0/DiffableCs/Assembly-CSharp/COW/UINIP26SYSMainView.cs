@@ -1,0 +1,187 @@
+// Dll : Assembly-CSharp.dll
+// Namespace: COW
+public class UINIP26SYSMainView : UIBaseView // TypeDefIndex: 30920
+{
+
+	// Fields
+	public UINetworkTextureExt TitleCdn; // 0x88
+	public UIButton RuleBtn; // 0x90
+	public UICountDownLabel CountDown; // 0x98
+	public UIGrid EntranceGrid; // 0xA0
+	public UIButton PeakDayBtn; // 0xA8
+	public GameObject PeakDayBubble; // 0xB0
+	public GameObject PeakDayUIFX; // 0xB8
+	public UILabel PeakDayLabel; // 0xC0
+	public GameObject PeakDayBubbleVFX; // 0xC8
+	public UINetworkTextureExt PeakDayCdn; // 0xD0
+	public UIButton RevenueBtn; // 0xD8
+	public GameObject RevenueBtnOpen; // 0xE0
+	public GameObject RevenueBtnGrey; // 0xE8
+	public UILabel RevenueLabel; // 0xF0
+	public GameObject RevenueUIFX; // 0xF8
+	public GameObject RevenueBtnRedPoint; // 0x100
+	public GameObject RevenueIcon; // 0x108
+	public UINetworkTextureExt RevenueCdn; // 0x110
+	public GameObject RevenueBubble; // 0x118
+	public UILabel RevenueBubbleLabel; // 0x120
+	public UINetworkTextureExt RevenueBubbleCdn; // 0x128
+	public GameObject RevenueBubbleBG; // 0x130
+	public UIButton Revenue2Btn; // 0x138
+	public GameObject Revenue2Icon; // 0x140
+	public GameObject Revenue2UIFX; // 0x148
+	public UILabel Revenue2Label; // 0x150
+	public GameObject Revenue2BtnOpen; // 0x158
+	public GameObject Revenue2BtnGrey; // 0x160
+	public GameObject Revenue2BtnRedPoint; // 0x168
+	public UINetworkTextureExt Revenue2Cdn; // 0x170
+	public GameObject Revenue2Bubble; // 0x178
+	public UILabel Revenue2BubbleLabel; // 0x180
+	public UINetworkTextureExt Revenue2BubbleCdn; // 0x188
+	public GameObject Revenue2BubbleBG; // 0x190
+	public UIButton CGBtn; // 0x198
+	public GameObject CGIcon; // 0x1A0
+	public GameObject CGUIFX; // 0x1A8
+	public UILabel CGLabel; // 0x1B0
+	public GameObject CGBtnOpen; // 0x1B8
+	public GameObject CGBtnRedPoint; // 0x1C0
+	public GameObject CGBtnGrey; // 0x1C8
+	public UINetworkTextureExt CGCdn; // 0x1D0
+	public GameObject CGBubble; // 0x1D8
+	public UILabel CGBubbleLabel; // 0x1E0
+	public UINetworkTextureExt CGBubbleCdn; // 0x1E8
+	public GameObject CGBubbleBG; // 0x1F0
+	public UIButton WebBtn; // 0x1F8
+	public GameObject WebIcon; // 0x200
+	public GameObject WebUIFX; // 0x208
+	public UILabel WebLabel; // 0x210
+	public GameObject WebBtnOpen; // 0x218
+	public GameObject WebBtnRedPoint; // 0x220
+	public GameObject WebBtnGrey; // 0x228
+	public UINetworkTextureExt WebCdn; // 0x230
+	public GameObject WebBubble; // 0x238
+	public UILabel WebBubbleLabel; // 0x240
+	public UINetworkTextureExt WebBubbleCdn; // 0x248
+	public GameObject WebBubbleBG; // 0x250
+	public UILabel PeakDayBubbleLabel; // 0x258
+	public GameObject PeakDayIcon; // 0x260
+	public UIButton MissionBtn; // 0x268
+	public GameObject MissionRedDot; // 0x270
+	public UILabel MissionProgressLabel; // 0x278
+	public UIBigEventCycleProgressRewardBoxView CycleRewardBoxGo; // 0x280
+	public UIButton ShareBtn; // 0x288
+	public UIButton ClaimBtn; // 0x290
+	public GameObject DefaultBgContainer; // 0x298
+	public GameObject SharePrompt; // 0x2A0
+	public GameObject UnshareContainer; // 0x2A8
+	public GameObject NormalHintPrompt; // 0x2B0
+	public UILabel NormalHintPromptLabel; // 0x2B8
+	public GameObject StageSkipPrompt; // 0x2C0
+	public UIButton StageSkipBtn; // 0x2C8
+	public UILabel TokenTipsLabel; // 0x2D0
+	public UISprite TokenTipsIcon; // 0x2D8
+	public GameObject TokenTipsRed; // 0x2E0
+	public UINetworkTexture ShareBigPrizaTexture; // 0x2E8
+	public GameObject CenterContainer; // 0x2F0
+	public GameObject PeakDayIconRedPoint; // 0x2F8
+	public GameObject ShareBgContainer; // 0x300
+	public GameObject NetworkBlock; // 0x308
+	public UIButton NetworkBlockCloseBtn; // 0x310
+	public GameObject MainStageContainer; // 0x318
+	public Transform TopBtnContainer; // 0x320
+	public Transform SwitchContainer; // 0x328
+	public UILabel ShareHintLabel; // 0x330
+	public GameObject SpecTipsBtnEnableIcon; // 0x338
+	public GameObject UIFX_SpecTipsBtn_Click; // 0x340
+	public GameObject SkipPromptMask; // 0x348
+	public UIButton Revenue3Btn; // 0x350
+	public GameObject Revenue3Icon; // 0x358
+	public GameObject Revenue3UIFX; // 0x360
+	public UILabel Revenue3Label; // 0x368
+	public GameObject Revenue3BtnOpen; // 0x370
+	public GameObject Revenue3BtnRedPoint; // 0x378
+	public GameObject Revenue3BtnGrey; // 0x380
+	public UINetworkTextureExt Revenue3Cdn; // 0x388
+	public GameObject Revenue3Bubble; // 0x390
+	public UILabel Revenue3BubbleLabel; // 0x398
+	public UINetworkTextureExt Revenue3BubbleCdn; // 0x3A0
+	public GameObject Revenue3BubbleBG; // 0x3A8
+	public UILabel ClaimBtnEnableLabel; // 0x3B0
+	public UINIP26SYSProgressRewardBoxView NormalRewardBoxGo1; // 0x3B8
+	public UINIP26SYSProgressRewardBoxView NormalRewardBoxGo2; // 0x3C0
+	public UINIP26SYSProgressRewardBoxView NormalRewardBoxGo3; // 0x3C8
+	public UINIP26SYSProgressRewardBoxView NormalRewardBoxGo4; // 0x3D0
+	public UINIP26SYSProgressRewardBoxView NormalRewardBoxGo5; // 0x3D8
+	public UILabel ProgressValueLabel; // 0x3E0
+	public Transform UIFX_ProgressBar; // 0x3E8
+	public UINetworkTextureExt TitlebgCdn; // 0x3F0
+	public GameObject SpecTipsBtnDisableIcon; // 0x3F8
+	public UIScrollView BgContentContainer; // 0x400
+	public GameObject Mask; // 0x408
+	public GameObject MainStage; // 0x410
+	public Transform FirstInAnimContainer; // 0x418
+	public Animation mainAni; // 0x420
+	public GameObject main; // 0x428
+	public GameObject ProgressThumbUIFX; // 0x430
+	public GameObject LeftMask; // 0x438
+	public GameObject CenterMask; // 0x440
+	public GameObject StarContainer; // 0x448
+	public UILabel StarScoreLabel; // 0x450
+	public UIButton StarRuleBtn; // 0x458
+	public UIScrollView ScrollView; // 0x460
+	public GameObject ShotStarItem; // 0x468
+	public GameObject StarItem; // 0x470
+	public Animation ScoreRulePanel; // 0x478
+	public UILabel ScoreRuleLabel1; // 0x480
+	public UILabel ScoreRuleLabel2; // 0x488
+	public UIGrid StarShotGrid; // 0x490
+	public UILabel ShotStarItemLabel; // 0x498
+	public UIButton GamePlayTipsBtn; // 0x4A0
+	public UIButton StarCloseBtn; // 0x4A8
+	public UINIP26SYSProgressBarView ProgressFillBar; // 0x4B0
+	public GameObject ProgressThumb; // 0x4B8
+	public UIButton AutoBtn; // 0x4C0
+	public GameObject AutoSelectIcon; // 0x4C8
+	public GameObject AutoContent; // 0x4D0
+	public GameObject StarSkipPrompt; // 0x4D8
+	public UIButton StarSkipBtn; // 0x4E0
+	public UILabel ClaimBtnDisableLabel; // 0x4E8
+	public UIButton CloseBtn; // 0x4F0
+	public UIButton TokenBtn; // 0x4F8
+	public UILabel TokenLabel; // 0x500
+	public UISprite TokenIcon; // 0x508
+	public GameObject FlyStartPos; // 0x510
+	public GameObject ShotContent; // 0x518
+	public GameObject StarShotGridBg; // 0x520
+	public GameObject GuideLock; // 0x528
+	public GameObject GuidePanel; // 0x530
+	public GameObject ShotStarItemOnceUIFX; // 0x538
+	public UIButton StarRuleCloseBtn; // 0x540
+	public GameObject ShotPos; // 0x548
+	public GameObject CityLightUIFX; // 0x550
+	public GameObject CityLightPanel; // 0x558
+	public GameObject UIFX_StarScore_Boom; // 0x560
+	public GameObject SpecTipsBtnEnableFirstUIFX; // 0x568
+	public GameObject SpecTipsBtnEnableUIFX; // 0x570
+	public GameObject MissionPromtGo; // 0x578
+	public UILabel MissionTokenPromptLabel; // 0x580
+	public UIButton StarAllInBtn; // 0x588
+	public Transform PreviewItem; // 0x590
+	public UIButton GameRecordBtn; // 0x598
+	public GameObject GameRecordPrompt; // 0x5A0
+	public GameObject ProgressValueUIFX; // 0x5A8
+	public GameObject CycleRewardBoxUIFX; // 0x5B0
+	public GameObject CommonEntranceBtn; // 0x5B8
+	public GameObject TokenComplement; // 0x5C0
+	public UILabel TokenComplementLabel; // 0x5C8
+
+	// Methods
+
+	// RVA: 0x5360FA0 Offset: 0x5360FA0 VA: 0x5360FA0 Slot: 4
+	protected override void OnInit(Transform holder) { }
+
+	// RVA: 0x5363400 Offset: 0x5363400 VA: 0x5363400
+	public void .ctor() { }
+
+	// RVA: 0x5363408 Offset: 0x5363408 VA: 0x5363408
+	public void <>iFixBaseProxy_OnInit(Transform P0) { }
+}

@@ -1,0 +1,41 @@
+// Dll : Assembly-CSharp.dll
+// Namespace: COW.GamePlay
+public class LMKOFLDAPDC // TypeDefIndex: 34489
+{
+
+	// Fields
+	public bool OFIFBJAHMLF; // 0x10
+	private LazyDictionary<uint, PBOCCFHCAPB> IDAJJFFFNGL; // 0x18
+
+	// Methods
+
+	// RVA: 0x5ECD380 Offset: 0x5ECD380 VA: 0x5ECD380
+	public void FDFBMLPBGJH(uint MGLNGCPFCNP, byte BKOMAONGAAD, uint PMAJHHBFNPE, float IEEJMIHDPBD, string DKEBKBBOKPJ) { }
+
+	// RVA: 0x5ECD714 Offset: 0x5ECD714 VA: 0x5ECD714
+	public void JPNKJGDCAAA(KNADHONDNIA NFGODEOKJDM, string DKEBKBBOKPJ) { }
+
+	// RVA: 0x5ECD9E0 Offset: 0x5ECD9E0 VA: 0x5ECD9E0
+	public void MCPLEJJFDLN(uint MGLNGCPFCNP, uint PMAJHHBFNPE, bool HMEIHEOKNPL, ENGHFGOEPHK HKFDKOHDDEG, string DKEBKBBOKPJ) { }
+
+	// RVA: 0x5ECDB44 Offset: 0x5ECDB44 VA: 0x5ECDB44
+	public void PBJJDBLNOCK(float JGPEBEGNBGC, float JFNNEFJACOK) { }
+
+	// RVA: 0x5ECDD48 Offset: 0x5ECDD48 VA: 0x5ECDD48
+	public void IOHEBJIHNHB() { }
+
+	// RVA: 0x5ECDF58 Offset: 0x5ECDF58 VA: 0x5ECDF58
+	public void KBNPKABHOAH(uint MGLNGCPFCNP, object[] BHALEMFNGJN) { }
+
+	// RVA: 0x5ECE040 Offset: 0x5ECE040 VA: 0x5ECE040
+	public List<PBOCCFHCAPB> ADKOPMEOHNK() { }
+
+	// RVA: 0x5ECE2E4 Offset: 0x5ECE2E4 VA: 0x5ECE2E4
+	public List<PBOCCFHCAPB> BNAKCGCJJKL(KBDOOADCCJG DKFMGIMBHLD) { }
+
+	// RVA: 0x5ECE64C Offset: 0x5ECE64C VA: 0x5ECE64C
+	public PBOCCFHCAPB EJPKHHLPAOG(uint MGLNGCPFCNP) { }
+
+	// RVA: 0x5ECE718 Offset: 0x5ECE718 VA: 0x5ECE718
+	public void .ctor() { }
+}

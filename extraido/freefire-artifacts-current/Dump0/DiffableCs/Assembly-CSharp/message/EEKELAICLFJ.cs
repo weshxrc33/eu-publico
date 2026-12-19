@@ -1,0 +1,22 @@
+// Dll : Assembly-CSharp.dll
+// Namespace: message
+public enum EEKELAICLFJ // TypeDefIndex: 2774
+{
+
+	// Fields
+	public uint value__; // 0x0
+	public const EEKELAICLFJ ECSGRI_MAX_ROUND = 1;
+	public const EEKELAICLFJ ECSGRI_CURRENT_ROUND = 2;
+	public const EEKELAICLFJ ECSGRI_CURRENT_PHASE = 3;
+	public const EEKELAICLFJ ECSGRI_MATCH_POINT = 4;
+	public const EEKELAICLFJ ECSGRI_MATCH_DRAW_STATE = 5;
+	public const EEKELAICLFJ ECSGRI_ROUND_AIRDROP_DATA_ID = 6;
+	public const EEKELAICLFJ ECSGRI_MATCH_START_BUFF = 7;
+	public const EEKELAICLFJ ECSGRI_MATCH_SCORE_EXT = 8;
+	public const EEKELAICLFJ ECSGRI_GAMEZONE_INDEX = 9;
+	public const EEKELAICLFJ ECSGRI_SPECIAL_ROUND = 10;
+	public const EEKELAICLFJ ECSGRI_GLOO_SPECIAL_ROUND = 11;
+	public const EEKELAICLFJ ECSGRI_EIGHTH_TRAIN_ROUND = 12;
+	public const EEKELAICLFJ ECSGRI_SURPRISESHOP_OPEN = 13;
+	public const EEKELAICLFJ ECSGRI_NB = 14;
+}

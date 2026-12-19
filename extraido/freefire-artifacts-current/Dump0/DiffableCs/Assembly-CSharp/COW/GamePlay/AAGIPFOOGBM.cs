@@ -1,0 +1,22 @@
+// Dll : Assembly-CSharp.dll
+// Namespace: COW.GamePlay
+internal static class AAGIPFOOGBM // TypeDefIndex: 34190
+{
+
+	// Methods
+
+	// RVA: 0x5DE845C Offset: 0x5DE845C VA: 0x5DE845C
+	public static bool BFOJJHFHIIM(EntityInfo NHBNPJOEIFK, DGOPCKMHKCD LGOBEECKNAM) { }
+
+	// RVA: 0x5DE84E4 Offset: 0x5DE84E4 VA: 0x5DE84E4
+	public static bool ALBPNLJILHM(EntityInfo NHBNPJOEIFK, KIKAMJAIOED EHDGHENJCEF) { }
+
+	// RVA: 0x5DE8638 Offset: 0x5DE8638 VA: 0x5DE8638
+	public static bool EOCCEGHPOMD(EntityInfo NHBNPJOEIFK, ACPDBPDCAFM HFBPPIMKOAL) { }
+
+	// RVA: 0x5DE878C Offset: 0x5DE878C VA: 0x5DE878C
+	public static bool LDMHCMENFCM(EntityInfo NHBNPJOEIFK, DJPPHMNBDGN CEOMIHJBOPF) { }
+
+	// RVA: 0x5DE88D8 Offset: 0x5DE88D8 VA: 0x5DE88D8
+	public static bool FOCNDPOFIKC(EntityInfo NHBNPJOEIFK, IGEEEPGKLLN HOLHJHHCAEH) { }
+}

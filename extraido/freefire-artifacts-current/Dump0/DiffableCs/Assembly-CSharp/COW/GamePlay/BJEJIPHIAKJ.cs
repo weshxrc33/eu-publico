@@ -1,0 +1,121 @@
+// Dll : Assembly-CSharp.dll
+// Namespace: COW.GamePlay
+public class BJEJIPHIAKJ // TypeDefIndex: 34365
+{
+
+	// Fields
+	public const string EOJIPKECFKD = "T_37_L_GUNBUFF_BUFFLEVEL";
+	public const string MHOLIJGHIME = "T_34_HI_CS_MAXED";
+	private const int GCOCADENFJM = 4;
+	private bool NFBPMHDOPDK; // 0x10
+	private byte[] ACKELKJOLOK; // 0x18
+	private readonly Dictionary<HMGPJFPFGNN, byte> CPBEAPLGOJO; // 0x20
+	private readonly Dictionary<HMGPJFPFGNN, AHFMKMNHNCC> DEPGPMJOCKH; // 0x28
+	private readonly Dictionary<uint, BattleLevelBuildConfigData> COAMLGFKIGJ; // 0x30
+	private readonly Dictionary<uint, BattleLevelAbilityConfigData> DIGPKPEEGJM; // 0x38
+
+	// Properties
+	public byte[] FFKDKMDBONH { get; }
+	public int OJJDDILLMFP { get; }
+
+	// Methods
+
+	// RVA: 0x5E4A2BC Offset: 0x5E4A2BC VA: 0x5E4A2BC
+	public byte[] PGHCCIFAICD() { }
+
+	// RVA: 0x5E4A314 Offset: 0x5E4A314 VA: 0x5E4A314
+	public int NFNNBIOHIEC() { }
+
+	// RVA: 0x5E4A374 Offset: 0x5E4A374 VA: 0x5E4A374
+	public void .ctor() { }
+
+	// RVA: 0x5E4A574 Offset: 0x5E4A574 VA: 0x5E4A574
+	private bool BCKLLIBOLNF(byte LKBOPDCKAJI) { }
+
+	// RVA: 0x5E4A610 Offset: 0x5E4A610 VA: 0x5E4A610
+	private List<BattleLevelAbilityConfigData> NFIEDDFKALP(uint[] NANKDLGDLCG) { }
+
+	// RVA: 0x5E4A8C8 Offset: 0x5E4A8C8 VA: 0x5E4A8C8
+	private void KEFIHHDJHKJ(HMGPJFPFGNN FOJGBPIKPAM) { }
+
+	// RVA: 0x5E4AAC0 Offset: 0x5E4AAC0 VA: 0x5E4AAC0
+	private void BAEPAMCPPLE(HMGPJFPFGNN FOJGBPIKPAM, byte LKBOPDCKAJI) { }
+
+	// RVA: 0x5E4AEAC Offset: 0x5E4AEAC VA: 0x5E4AEAC
+	public void FHHLMNEAFBG(HMGPJFPFGNN FOJGBPIKPAM, byte MEKJDNPKCDL, byte FFOHFMNNKGF) { }
+
+	// RVA: 0x5E4B280 Offset: 0x5E4B280 VA: 0x5E4B280
+	public void DKENLFFBLCL(HMGPJFPFGNN FOJGBPIKPAM, ushort JOHIOCEFLED, ushort LGLLPKOEGGL) { }
+
+	// RVA: 0x5E4B55C Offset: 0x5E4B55C VA: 0x5E4B55C
+	internal void EPGBBAAKBCO(MKMEEGKBNCI EAGECFPGCCI) { }
+
+	// RVA: 0x5E4B984 Offset: 0x5E4B984 VA: 0x5E4B984
+	internal void FOFPIAKCCNP(DFDOAAJPDBL EAGECFPGCCI) { }
+
+	// RVA: 0x5E4BBD8 Offset: 0x5E4BBD8 VA: 0x5E4BBD8
+	internal void BAFKONNADFP(KCNHHPHJFIO EAGECFPGCCI) { }
+
+	// RVA: 0x5E4BFBC Offset: 0x5E4BFBC VA: 0x5E4BFBC
+	private static void LGNMNJBNEBB(HMGPJFPFGNN FOJGBPIKPAM, byte MLNMADCBFBM, bool ODDOMNINGEP) { }
+
+	// RVA: 0x5E4C168 Offset: 0x5E4C168 VA: 0x5E4C168
+	public void PCJFACDHACA() { }
+
+	// RVA: 0x5E4C3B0 Offset: 0x5E4C3B0 VA: 0x5E4C3B0
+	public bool MIDMLGMHPBF(byte LKBOPDCKAJI, out BattleLevelBuildConfigData IPLOKIPMFLB) { }
+
+	// RVA: 0x5E4C45C Offset: 0x5E4C45C VA: 0x5E4C45C
+	public bool HECDGBNAJGE(uint ONNLKABGGOF, out BattleLevelAbilityConfigData EKHCKKIBFPO) { }
+
+	// RVA: 0x5E4C508 Offset: 0x5E4C508 VA: 0x5E4C508
+	public bool GKACHJKGEID(HMGPJFPFGNN FOJGBPIKPAM, out AHFMKMNHNCC LEDIHGKGPPE) { }
+
+	// RVA: 0x5E4C5E8 Offset: 0x5E4C5E8 VA: 0x5E4C5E8
+	public void OFKCIIHIBBB(int JIBNFDILIPD) { }
+
+	// RVA: 0x5E4C6E4 Offset: 0x5E4C6E4 VA: 0x5E4C6E4
+	public void FDNCOPFPAIM() { }
+
+	// RVA: 0x5E4C7C8 Offset: 0x5E4C7C8 VA: 0x5E4C7C8
+	public void DLIDHBIGMNF() { }
+
+	// RVA: 0x5E4C9A0 Offset: 0x5E4C9A0 VA: 0x5E4C9A0
+	public void JEKLFCMDLNK() { }
+
+	// RVA: 0x5E4CB38 Offset: 0x5E4CB38 VA: 0x5E4CB38
+	public bool EBHNKNNJHEO() { }
+
+	// RVA: 0x5E4CBA0 Offset: 0x5E4CBA0 VA: 0x5E4CBA0
+	public bool IPGKELJIHAB(HMGPJFPFGNN FOJGBPIKPAM) { }
+
+	// RVA: 0x5E4CC74 Offset: 0x5E4CC74 VA: 0x5E4CC74
+	public bool NKEMNKDKIHB(CSShopItemData BHALEMFNGJN) { }
+
+	// RVA: 0x5E4CDC0 Offset: 0x5E4CDC0 VA: 0x5E4CDC0
+	public bool GDFDPPLPJLK(CSShopItemData BHALEMFNGJN, HMGPJFPFGNN FOJGBPIKPAM) { }
+
+	// RVA: 0x5E4CEC4 Offset: 0x5E4CEC4 VA: 0x5E4CEC4
+	public bool HNAJIDCPBBC(CSShopItemData BHALEMFNGJN, HMGPJFPFGNN FOJGBPIKPAM) { }
+
+	// RVA: 0x5E4CFD0 Offset: 0x5E4CFD0 VA: 0x5E4CFD0
+	public bool DCIOLCFLKIJ(bool IADFDLGBIIC, int OJMGPIOEOBO, HMGPJFPFGNN NHAFBKNPOND) { }
+
+	// RVA: 0x5E4D104 Offset: 0x5E4D104 VA: 0x5E4D104
+	public byte NFFOFFFFDAH(HMGPJFPFGNN FOJGBPIKPAM) { }
+
+	// RVA: 0x5E4D1F4 Offset: 0x5E4D1F4 VA: 0x5E4D1F4
+	public void LHDOGJNBBMK(Dictionary<byte, int> CNHKMMFNBJG, bool ABEPECMBKPK, bool OMEPJKBGMGB) { }
+
+	// RVA: 0x5E4D640 Offset: 0x5E4D640 VA: 0x5E4D640
+	public void IMNHIMNCECH(HMGPJFPFGNN FOJGBPIKPAM, byte MLNMADCBFBM) { }
+
+	// RVA: 0x5E4D768 Offset: 0x5E4D768 VA: 0x5E4D768
+	public void FMHCJGDOJOI(HMGPJFPFGNN FOJGBPIKPAM, byte MLNMADCBFBM) { }
+
+	// RVA: 0x5E4C304 Offset: 0x5E4C304 VA: 0x5E4C304
+	public bool KOMAJLMJIMO() { }
+
+	// RVA: 0x5E4DA70 Offset: 0x5E4DA70 VA: 0x5E4DA70
+	public EighthInfiniteEffectData IDDBHPJKICG(byte LKBOPDCKAJI) { }
+}

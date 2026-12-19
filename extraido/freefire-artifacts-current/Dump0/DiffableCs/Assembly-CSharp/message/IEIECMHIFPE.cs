@@ -1,0 +1,19 @@
+// Dll : Assembly-CSharp.dll
+// Namespace: message
+public enum IEIECMHIFPE // TypeDefIndex: 2737
+{
+
+	// Fields
+	public uint value__; // 0x0
+	public const IEIECMHIFPE EPRI_TREASURY_DOOR_ISOPENED = 0;
+	public const IEIECMHIFPE EPRI_TREASURY_ISAVAILABLE = 1;
+	public const IEIECMHIFPE EPRI_TREASURY_CHARGE_PROGRESS = 2;
+	public const IEIECMHIFPE EPRI_TREASURY_UAV_DEAD = 3;
+	public const IEIECMHIFPE EPRI_TREASURY_TeamsInTrigger = 4;
+	public const IEIECMHIFPE EPRI_TREASURY_NBOrangeFox_BREAK_DOOR = 5;
+	public const IEIECMHIFPE EPRI_TREASURY_UpgradeGem = 6;
+	public const IEIECMHIFPE EPRI_TREASURY_OPEN_WITH_RELEASE_UAV_BUFF = 7;
+	public const IEIECMHIFPE EPRI_TREASURY_ROBBED = 8;
+	public const IEIECMHIFPE EPRI_TREASURY_ROBBERTEAMID = 9;
+	public const IEIECMHIFPE EPRI_TREASURY_NB = 10;
+}

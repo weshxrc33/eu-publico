@@ -1,0 +1,31 @@
+// Dll : Assembly-CSharp.dll
+// Namespace: COW
+public class UIRoomPentaPlayerWithTeamItemView : UIBaseView // TypeDefIndex: 31288
+{
+
+	// Fields
+	public UIWidget UIRoomPentaPlayerWithTeamItem; // 0x88
+	public GameObject Selected; // 0x90
+	public UIEffectSprite TeamIcon; // 0x98
+	public UISprite TeamFakeIcon; // 0xA0
+	public UILabel TeamName; // 0xA8
+	public UILabel Id; // 0xB0
+	public GameObject PlayerGo1; // 0xB8
+	public GameObject PlayerGo2; // 0xC0
+	public GameObject PlayerGo3; // 0xC8
+	public GameObject PlayerGo4; // 0xD0
+	public GameObject PlayerGo5; // 0xD8
+	public UIButton InteractionBtn; // 0xE0
+	public UIButton InteractionBtn1; // 0xE8
+
+	// Methods
+
+	// RVA: 0x53CC0CC Offset: 0x53CC0CC VA: 0x53CC0CC Slot: 4
+	protected override void OnInit(Transform holder) { }
+
+	// RVA: 0x53CC510 Offset: 0x53CC510 VA: 0x53CC510
+	public void .ctor() { }
+
+	// RVA: 0x53CC518 Offset: 0x53CC518 VA: 0x53CC518
+	public void <>iFixBaseProxy_OnInit(Transform P0) { }
+}

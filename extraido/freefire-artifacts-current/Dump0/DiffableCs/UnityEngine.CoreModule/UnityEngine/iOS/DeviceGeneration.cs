@@ -1,0 +1,94 @@
+// Dll : UnityEngine.CoreModule.dll
+// Namespace: UnityEngine.iOS
+public enum DeviceGeneration // TypeDefIndex: 42705
+{
+
+	// Fields
+	public int value__; // 0x0
+	public const DeviceGeneration Unknown = 0;
+	public const DeviceGeneration iPhone = 1;
+	public const DeviceGeneration iPhone3G = 2;
+	public const DeviceGeneration iPhone3GS = 3;
+	public const DeviceGeneration iPodTouch1Gen = 4;
+	public const DeviceGeneration iPodTouch2Gen = 5;
+	public const DeviceGeneration iPodTouch3Gen = 6;
+	public const DeviceGeneration iPad1Gen = 7;
+	public const DeviceGeneration iPhone4 = 8;
+	public const DeviceGeneration iPodTouch4Gen = 9;
+	public const DeviceGeneration iPad2Gen = 10;
+	public const DeviceGeneration iPhone4S = 11;
+	public const DeviceGeneration iPad3Gen = 12;
+	public const DeviceGeneration iPhone5 = 13;
+	public const DeviceGeneration iPodTouch5Gen = 14;
+	public const DeviceGeneration iPadMini1Gen = 15;
+	public const DeviceGeneration iPad4Gen = 16;
+	public const DeviceGeneration iPhone5C = 17;
+	public const DeviceGeneration iPhone5S = 18;
+	public const DeviceGeneration iPadAir1 = 19;
+	public const DeviceGeneration iPadMini2Gen = 20;
+	public const DeviceGeneration iPhone6 = 21;
+	public const DeviceGeneration iPhone6Plus = 22;
+	public const DeviceGeneration iPadMini3Gen = 23;
+	public const DeviceGeneration iPadAir2 = 24;
+	public const DeviceGeneration iPhone6S = 25;
+	public const DeviceGeneration iPhone6SPlus = 26;
+	public const DeviceGeneration iPadPro1Gen = 27;
+	public const DeviceGeneration iPadMini4Gen = 28;
+	public const DeviceGeneration iPhoneSE1Gen = 29;
+	public const DeviceGeneration iPadPro10Inch1Gen = 30;
+	public const DeviceGeneration iPhone7 = 31;
+	public const DeviceGeneration iPhone7Plus = 32;
+	public const DeviceGeneration iPodTouch6Gen = 33;
+	public const DeviceGeneration iPad5Gen = 34;
+	public const DeviceGeneration iPadPro2Gen = 35;
+	public const DeviceGeneration iPadPro10Inch2Gen = 36;
+	public const DeviceGeneration iPhone8 = 37;
+	public const DeviceGeneration iPhone8Plus = 38;
+	public const DeviceGeneration iPhoneX = 39;
+	public const DeviceGeneration iPhoneXS = 40;
+	public const DeviceGeneration iPhoneXSMax = 41;
+	public const DeviceGeneration iPhoneXR = 42;
+	public const DeviceGeneration iPadPro11Inch = 43;
+	public const DeviceGeneration iPadPro3Gen = 44;
+	public const DeviceGeneration iPad6Gen = 45;
+	public const DeviceGeneration iPadAir3Gen = 46;
+	public const DeviceGeneration iPadMini5Gen = 47;
+	public const DeviceGeneration iPhone11 = 48;
+	public const DeviceGeneration iPhone11Pro = 49;
+	public const DeviceGeneration iPhone11ProMax = 50;
+	public const DeviceGeneration iPodTouch7Gen = 51;
+	public const DeviceGeneration iPad7Gen = 52;
+	public const DeviceGeneration iPhoneSE2Gen = 53;
+	public const DeviceGeneration iPadPro11Inch2Gen = 54;
+	public const DeviceGeneration iPadPro4Gen = 55;
+	public const DeviceGeneration iPhone12Mini = 56;
+	public const DeviceGeneration iPhone12 = 57;
+	public const DeviceGeneration iPhone12Pro = 58;
+	public const DeviceGeneration iPhone12ProMax = 59;
+	public const DeviceGeneration iPad8Gen = 60;
+	public const DeviceGeneration iPadAir4Gen = 61;
+	public const DeviceGeneration iPad9Gen = 62;
+	public const DeviceGeneration iPadMini6Gen = 63;
+	public const DeviceGeneration iPhone13 = 64;
+	public const DeviceGeneration iPhone13Mini = 65;
+	public const DeviceGeneration iPhone13Pro = 66;
+	public const DeviceGeneration iPhone13ProMax = 67;
+	public const DeviceGeneration iPadPro5Gen = 68;
+	public const DeviceGeneration iPadPro11Inch3Gen = 69;
+	public const DeviceGeneration iPhoneSE3Gen = 70;
+	public const DeviceGeneration iPadAir5Gen = 71;
+	public const DeviceGeneration iPhone14 = 72;
+	public const DeviceGeneration iPhone14Plus = 73;
+	public const DeviceGeneration iPhone14Pro = 74;
+	public const DeviceGeneration iPhone14ProMax = 75;
+	public const DeviceGeneration iPadPro6Gen = 76;
+	public const DeviceGeneration iPadPro11Inch4Gen = 77;
+	public const DeviceGeneration iPad10Gen = 78;
+	public const DeviceGeneration iPhone15 = 79;
+	public const DeviceGeneration iPhone15Plus = 80;
+	public const DeviceGeneration iPhone15Pro = 81;
+	public const DeviceGeneration iPhone15ProMax = 82;
+	public const DeviceGeneration iPhoneUnknown = 10001;
+	public const DeviceGeneration iPadUnknown = 10002;
+	public const DeviceGeneration iPodTouchUnknown = 10003;
+}

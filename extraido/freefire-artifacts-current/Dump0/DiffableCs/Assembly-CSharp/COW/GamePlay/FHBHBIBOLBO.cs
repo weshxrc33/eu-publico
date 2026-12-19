@@ -1,0 +1,89 @@
+// Dll : Assembly-CSharp.dll
+// Namespace: COW.GamePlay
+public class FHBHBIBOLBO // TypeDefIndex: 35214
+{
+
+	// Fields
+	private Transform OPMMDJJIFAO; // 0x10
+	private CharacterController BNBPBKHPJBB; // 0x18
+	private OPKDDPLAMAK CBDIMICLONF; // 0x20
+	private Vector3 OEOMCKMDBAL; // 0x28
+	private float AENIPCFKJEN; // 0x34
+	private float CLGDFANNIGN; // 0x38
+	private float AJCAJIOPPJJ; // 0x3C
+	private float ADGACNHDFOB; // 0x40
+	private const float PBJALIBJHMM = 0.1;
+	private const float AGACJLFMFGF = 0.2;
+	private const float JBCHHLJIIIO = -0.5;
+	private const float CMLDNIIPDEG = 0.002;
+	private NLICMOJJPLD CJDOFPKOLKN; // 0x44
+	private bool FBCHDNHMDAK; // 0x48
+	private float DIHAPCPOHCF; // 0x4C
+	private float DKCIFLGIDIO; // 0x50
+	private float IOEMMNMBIDJ; // 0x54
+
+	// Methods
+
+	// RVA: 0x61CB678 Offset: 0x61CB678 VA: 0x61CB678
+	public void BNADPKBHBPA(Transform KINBIIABFJN, CharacterController FKLEOLPLOKH, OPKDDPLAMAK DLIDOJEJMMC) { }
+
+	// RVA: 0x61CB788 Offset: 0x61CB788 VA: 0x61CB788
+	public void BKFDBJJFOAC(float JFNNEFJACOK, LCEMAGFJDOO HBEDHADFDKC, Quaternion JEOAGNPFKGB) { }
+
+	// RVA: 0x61CCD9C Offset: 0x61CCD9C VA: 0x61CCD9C
+	private void CGFNCMAIFPK(bool GFINGMBJOFP, bool OMNPNNNIHDB, bool KMCNMLFHACF, float POHNABFEOJI, float CBCAEODFFIB) { }
+
+	// RVA: 0x61CCFD0 Offset: 0x61CCFD0 VA: 0x61CCFD0
+	private void CLHFLFDJKOM(bool GFINGMBJOFP, float POHNABFEOJI, float CBCAEODFFIB) { }
+
+	// RVA: 0x61CCF68 Offset: 0x61CCF68 VA: 0x61CCF68
+	private void EELKGEOGLCF() { }
+
+	// RVA: 0x61CC374 Offset: 0x61CC374 VA: 0x61CC374
+	private bool GCEKKLHJBHF(float JFNNEFJACOK, bool OMNPNNNIHDB) { }
+
+	// RVA: 0x61CD23C Offset: 0x61CD23C VA: 0x61CD23C
+	private bool CLNPPKIPIIO() { }
+
+	// RVA: 0x61CBC4C Offset: 0x61CBC4C VA: 0x61CBC4C
+	private Vector3 AIGDJLFJMKL(float JFNNEFJACOK, LCEMAGFJDOO HBEDHADFDKC, Quaternion JEOAGNPFKGB, bool GFINGMBJOFP) { }
+
+	// RVA: 0x61CD340 Offset: 0x61CD340 VA: 0x61CD340
+	private static void LKJPNOIMCAA(LCEMAGFJDOO HBEDHADFDKC, out Vector3 OIKPMIBBHDF, out float NCEJAKJJOAN) { }
+
+	// RVA: 0x61CD5E0 Offset: 0x61CD5E0 VA: 0x61CD5E0
+	private static Vector3 FPONAKECIJF(float JFNNEFJACOK, Vector3 OIKPMIBBHDF, float IGELFBNILLL, LCEMAGFJDOO HBEDHADFDKC, Quaternion JEOAGNPFKGB) { }
+
+	// RVA: 0x61CC094 Offset: 0x61CC094 VA: 0x61CC094
+	private Vector3 OHDGPCMHDID(LCEMAGFJDOO HBEDHADFDKC, Quaternion JEOAGNPFKGB) { }
+
+	// RVA: 0x61CDB24 Offset: 0x61CDB24 VA: 0x61CDB24
+	private static Vector3 PCHCHEJCHEO(Vector3 NDGLAHAGMGE, Quaternion JEOAGNPFKGB) { }
+
+	// RVA: 0x61CD808 Offset: 0x61CD808 VA: 0x61CD808
+	private static Vector3 AGAFNBIILNO(Quaternion JEOAGNPFKGB) { }
+
+	// RVA: 0x61CBF0C Offset: 0x61CBF0C VA: 0x61CBF0C
+	private bool JNBIHLOOOBB(bool GFINGMBJOFP) { }
+
+	// RVA: 0x61CDA2C Offset: 0x61CDA2C VA: 0x61CDA2C
+	private float JEEGMNLMHLL(float AGHAHFGOGAK, LCEMAGFJDOO HBEDHADFDKC) { }
+
+	// RVA: 0x61CDCEC Offset: 0x61CDCEC VA: 0x61CDCEC
+	private float LOKMHCOCNLI(LCEMAGFJDOO HBEDHADFDKC) { }
+
+	// RVA: 0x61CD560 Offset: 0x61CD560 VA: 0x61CD560
+	private float OPJDADFKIOA(LCEMAGFJDOO HBEDHADFDKC) { }
+
+	// RVA: 0x61CBFF0 Offset: 0x61CBFF0 VA: 0x61CBFF0
+	private float JEALPBPGLBL(LCEMAGFJDOO HBEDHADFDKC) { }
+
+	// RVA: 0x61CC2AC Offset: 0x61CC2AC VA: 0x61CC2AC
+	private float ELKPJABOBFP(LCEMAGFJDOO HBEDHADFDKC) { }
+
+	// RVA: 0x61CCAB8 Offset: 0x61CCAB8 VA: 0x61CCAB8
+	private void JOAEEPIBECG(float JFNNEFJACOK) { }
+
+	// RVA: 0x61CDD6C Offset: 0x61CDD6C VA: 0x61CDD6C
+	public void .ctor() { }
+}

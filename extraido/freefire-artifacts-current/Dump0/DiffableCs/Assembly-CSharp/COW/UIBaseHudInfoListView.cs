@@ -1,0 +1,28 @@
+// Dll : Assembly-CSharp.dll
+// Namespace: COW
+public class UIBaseHudInfoListView : UIBaseView // TypeDefIndex: 28051
+{
+
+	// Fields
+	public UIButton RightClose; // 0x88
+	public TweenPosition Pivot; // 0x90
+	public GameObject InfoPanel; // 0x98
+	public GameObject playerTab; // 0xA0
+	public UIToggleButton PlayerToggleBtn; // 0xA8
+	public GameObject airdropTab; // 0xB0
+	public UIToggleButton AirdropToggleBtn; // 0xB8
+	public GameObject Airdrop; // 0xC0
+	public UIScrollView AirdropList; // 0xC8
+	public UIGrid AirdropGrid; // 0xD0
+	public GameObject Player; // 0xD8
+	public UIScrollView PlayerList; // 0xE0
+	public UIEasyList PlayerGrid; // 0xE8
+	public GameObject PCBG; // 0xF0
+	public GameObject MobileBG; // 0xF8
+	public GameObject GlassBG; // 0x100
+
+	// Methods
+
+	// RVA: 0x4FEDCC4 Offset: 0x4FEDCC4 VA: 0x4FEDCC4
+	public void .ctor() { }
+}

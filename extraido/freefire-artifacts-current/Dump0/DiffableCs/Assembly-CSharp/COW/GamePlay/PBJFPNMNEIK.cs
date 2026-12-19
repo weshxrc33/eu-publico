@@ -1,0 +1,86 @@
+// Dll : Assembly-CSharp.dll
+// Namespace: COW.GamePlay
+internal enum PBJFPNMNEIK // TypeDefIndex: 34719
+{
+
+	// Fields
+	public int value__; // 0x0
+	public const PBJFPNMNEIK PrimaryWeapon1 = 0;
+	public const PBJFPNMNEIK PrimaryWeapon2 = 1;
+	public const PBJFPNMNEIK SecondaryWeapon = 2;
+	public const PBJFPNMNEIK ExplosiveWeapon = 3;
+	public const PBJFPNMNEIK MeleeWeapon = 4;
+	public const PBJFPNMNEIK HeavyWeapon = 5;
+	public const PBJFPNMNEIK Helmet = 6;
+	public const PBJFPNMNEIK Bag = 7;
+	public const PBJFPNMNEIK Vest = 8;
+	public const PBJFPNMNEIK Package = 9;
+	public const PBJFPNMNEIK AvatarGeneral = 10;
+	public const PBJFPNMNEIK CampFire = 11;
+	public const PBJFPNMNEIK Camouflage = 12;
+	public const PBJFPNMNEIK Building = 13;
+	public const PBJFPNMNEIK Landmine = 14;
+	public const PBJFPNMNEIK RedEnvelope = 15;
+	public const PBJFPNMNEIK FlashBomb = 16;
+	public const PBJFPNMNEIK MiniSentry = 17;
+	public const PBJFPNMNEIK WaterBall = 18;
+	public const PBJFPNMNEIK PaintSprayer = 19;
+	public const PBJFPNMNEIK ThrowingKnife = 20;
+	public const PBJFPNMNEIK Dummy = 21;
+	public const PBJFPNMNEIK BuildingBrick = 22;
+	public const PBJFPNMNEIK SmokeGrenade = 23;
+	public const PBJFPNMNEIK Fireworks = 24;
+	public const PBJFPNMNEIK Combined = 25;
+	public const PBJFPNMNEIK BigToyGrenade = 26;
+	public const PBJFPNMNEIK MagneticField = 27;
+	public const PBJFPNMNEIK PersonalUAV = 28;
+	public const PBJFPNMNEIK BuildingCraft = 29;
+	public const PBJFPNMNEIK FrozenGrenade = 30;
+	public const PBJFPNMNEIK SnowBall = 31;
+	public const PBJFPNMNEIK FlameFlask = 32;
+	public const PBJFPNMNEIK SmokeFlask = 33;
+	public const PBJFPNMNEIK AntiCloth = 34;
+	public const PBJFPNMNEIK DeIceWall = 35;
+	public const PBJFPNMNEIK JumpPad = 36;
+	public const PBJFPNMNEIK Telescope = 37;
+	public const PBJFPNMNEIK HandCatapult = 38;
+	public const PBJFPNMNEIK PersonalShop = 39;
+	public const PBJFPNMNEIK HealUAV = 40;
+	public const PBJFPNMNEIK AirDropCar = 41;
+	public const PBJFPNMNEIK CreateLootBox = 42;
+	public const PBJFPNMNEIK LoadoutAirDrop = 43;
+	public const PBJFPNMNEIK LoadoutGameMission = 44;
+	public const PBJFPNMNEIK MultiExplosiveGrenade = 45;
+	public const PBJFPNMNEIK EMPGrenade = 46;
+	public const PBJFPNMNEIK FireKunai = 47;
+	public const PBJFPNMNEIK ThunderKunai = 48;
+	public const PBJFPNMNEIK WindKunai = 49;
+	public const PBJFPNMNEIK TechDevice = 50;
+	public const PBJFPNMNEIK NBGPHiraishin = 51;
+	public const PBJFPNMNEIK IceWallUAV = 52;
+	public const PBJFPNMNEIK DreamlandBoyGrenade = 53;
+	public const PBJFPNMNEIK MapThrower = 54;
+	public const PBJFPNMNEIK TeamBuffSupporter = 55;
+	public const PBJFPNMNEIK ReinforcedAnvil = 56;
+	public const PBJFPNMNEIK PocketRevivePointPlacer = 57;
+	public const PBJFPNMNEIK Dart = 58;
+	public const PBJFPNMNEIK ForceFieldGrenade = 59;
+	public const PBJFPNMNEIK AstrolGatePlacer = 60;
+	public const PBJFPNMNEIK TeamGather = 61;
+	public const PBJFPNMNEIK LobbySocialDeform = 62;
+	public const PBJFPNMNEIK PassiveDevice = 63;
+	public const PBJFPNMNEIK PassiveCamouflage = 64;
+	public const PBJFPNMNEIK FlameGrenade = 65;
+	public const PBJFPNMNEIK ScanGrenade = 66;
+	public const PBJFPNMNEIK IceWallEquipmentPlacer = 67;
+	public const PBJFPNMNEIK SupplementShopPlacer = 68;
+	public const PBJFPNMNEIK PickupProbePlacer = 69;
+	public const PBJFPNMNEIK MeteoriteSummonItem = 70;
+	public const PBJFPNMNEIK KongmingLantern = 71;
+	public const PBJFPNMNEIK MAX = 72;
+	public const PBJFPNMNEIK FirstEquipment = 6;
+	public const PBJFPNMNEIK LastEquipment = 10;
+	public const PBJFPNMNEIK EquipmentSLotCount = 5;
+	public const PBJFPNMNEIK Unknown = -1;
+	public const PBJFPNMNEIK Empty = 73;
+}

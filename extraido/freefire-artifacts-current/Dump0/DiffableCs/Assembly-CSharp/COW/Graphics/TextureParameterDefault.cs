@@ -1,0 +1,13 @@
+// Dll : Assembly-CSharp.dll
+// Namespace: COW.Graphics
+public enum TextureParameterDefault // TypeDefIndex: 32527
+{
+
+	// Fields
+	public int value__; // 0x0
+	public const TextureParameterDefault None = 0;
+	public const TextureParameterDefault Black = 1;
+	public const TextureParameterDefault White = 2;
+	public const TextureParameterDefault Transparent = 3;
+	public const TextureParameterDefault Lut2D = 4;
+}

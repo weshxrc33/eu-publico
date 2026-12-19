@@ -1,0 +1,67 @@
+// Dll : Assembly-CSharp.dll
+// Namespace: COW.GamePlay
+public class NACFKIJGFCP : FFGNJPAAOII // TypeDefIndex: 34632
+{
+
+	// Fields
+	private readonly Dictionary<uint, FJFPMJALKJO[]> APGHLBJEOEM; // 0x10
+
+	// Methods
+
+	// RVA: 0x5F5C090 Offset: 0x5F5C090 VA: 0x5F5C090
+	internal void ILGIMFCDPGF(FMGNJGLIOBI AOMCCIEKMAI) { }
+
+	// RVA: 0x5F5C5EC Offset: 0x5F5C5EC VA: 0x5F5C5EC
+	internal void FCCPPKCAMNA(KJFBMAPCHIB EPBFBPPMGBL) { }
+
+	// RVA: 0x5F5C8F4 Offset: 0x5F5C8F4 VA: 0x5F5C8F4
+	public void KHFLHKKCEKG(HMGPJFPFGNN JNKPJPCBOGM, uint OBHHANFPJCJ) { }
+
+	// RVA: 0x5F5CA5C Offset: 0x5F5CA5C VA: 0x5F5CA5C
+	public void BNLPDJCGMJP(HMGPJFPFGNN JNKPJPCBOGM, uint OBHHANFPJCJ) { }
+
+	// RVA: 0x5F5CBC4 Offset: 0x5F5CBC4 VA: 0x5F5CBC4
+	public void KDJOMGLKNCJ(HMGPJFPFGNN JNKPJPCBOGM, uint OBHHANFPJCJ, uint JIDJDLMBEIP) { }
+
+	// RVA: 0x5F5CD44 Offset: 0x5F5CD44 VA: 0x5F5CD44
+	internal void JLGJIPHGEAB(GLMBLEMGPOP EAGECFPGCCI) { }
+
+	// RVA: 0x5F5CED0 Offset: 0x5F5CED0 VA: 0x5F5CED0
+	internal void NGKAHKBLCGF(LNHPIALBJDM EAGECFPGCCI) { }
+
+	// RVA: 0x5F5D0F4 Offset: 0x5F5D0F4 VA: 0x5F5D0F4 Slot: 4
+	public KIILNPPEBHG DLIHGIEDKKP() { }
+
+	// RVA: 0x5F5D154 Offset: 0x5F5D154 VA: 0x5F5D154 Slot: 5
+	public void INEIMFNHPCE() { }
+
+	// RVA: 0x5F5D1B0 Offset: 0x5F5D1B0 VA: 0x5F5D1B0 Slot: 6
+	public void LLILLIAGEKO() { }
+
+	// RVA: 0x5F5D20C Offset: 0x5F5D20C VA: 0x5F5D20C Slot: 7
+	public void BKFDBJJFOAC(float JGPEBEGNBGC, float JFNNEFJACOK) { }
+
+	// RVA: 0x5F5D284 Offset: 0x5F5D284 VA: 0x5F5D284 Slot: 8
+	public void OGPJJDBJAOE() { }
+
+	// RVA: 0x5F5D7E8 Offset: 0x5F5D7E8 VA: 0x5F5D7E8 Slot: 9
+	public void JJHKDNIKPOM() { }
+
+	// RVA: 0x5F5CDAC Offset: 0x5F5CDAC VA: 0x5F5CDAC
+	public void AINNOCPBGHH(IPJBLCLDPOL CNHKMMFNBJG) { }
+
+	// RVA: 0x5F5CF38 Offset: 0x5F5CF38 VA: 0x5F5CF38
+	public void FFLJDACECEG(CMKMJHALKFC CNHKMMFNBJG) { }
+
+	// RVA: 0x5F5D878 Offset: 0x5F5D878 VA: 0x5F5D878
+	public void JLLMPGDHFHG(uint KJIGCHCJHCC) { }
+
+	// RVA: 0x5F5DD8C Offset: 0x5F5DD8C VA: 0x5F5DD8C
+	public void JJNFIENNKLC() { }
+
+	// RVA: 0x5F5DE48 Offset: 0x5F5DE48 VA: 0x5F5DE48
+	public UIHudTechBuildPointSelectionItemViewData[] FHBLCBMNNDO(uint KJIGCHCJHCC) { }
+
+	// RVA: 0x5F5E204 Offset: 0x5F5E204 VA: 0x5F5E204
+	public void .ctor() { }
+}

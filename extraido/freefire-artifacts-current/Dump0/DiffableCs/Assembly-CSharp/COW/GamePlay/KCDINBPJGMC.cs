@@ -1,0 +1,85 @@
+// Dll : Assembly-CSharp.dll
+// Namespace: COW.GamePlay
+internal class KCDINBPJGMC // TypeDefIndex: 36693
+{
+
+	// Fields
+	protected HFNHHJILEMM BNJHGFDNKHF; // 0x10
+	protected NetworkAIPawn BOKIFJDOJLO; // 0x18
+	protected CKPLHKHCOHA HNCOBHBIOBI; // 0x20
+	protected IAIWarningRegion PPBIPBMKICM; // 0x50
+	protected int FKLCOJFBNJI; // 0x58
+
+	// Properties
+	public HFNHHJILEMM FDHCOEANPAF { get; }
+	public NetworkAIPawn OJFPLOFMLHL { get; }
+	public CKPLHKHCOHA PMJILDIABGH { get; }
+
+	// Methods
+
+	// RVA: 0x6988900 Offset: 0x6988900 VA: 0x6988900
+	public HFNHHJILEMM LHAEBPJNGHH() { }
+
+	// RVA: 0x6988958 Offset: 0x6988958 VA: 0x6988958
+	public NetworkAIPawn NKAEGKDHLPP() { }
+
+	// RVA: 0x69889B0 Offset: 0x69889B0 VA: 0x69889B0
+	public CKPLHKHCOHA BMECMJLJHIN() { }
+
+	// RVA: 0x6988A1C Offset: 0x6988A1C VA: 0x6988A1C
+	public void .ctor(NetworkAIPawn CPPADHGBCEG, HFNHHJILEMM EEMKBMKGCBG) { }
+
+	// RVA: 0x6988A64 Offset: 0x6988A64 VA: 0x6988A64 Slot: 4
+	public virtual void BLFBCELOEIC() { }
+
+	// RVA: 0x6988AB8 Offset: 0x6988AB8 VA: 0x6988AB8 Slot: 5
+	public virtual void JKCJMILIFOD() { }
+
+	// RVA: 0x6988B10 Offset: 0x6988B10 VA: 0x6988B10
+	protected void IOPJNIHGLEG() { }
+
+	// RVA: 0x6988E10 Offset: 0x6988E10 VA: 0x6988E10 Slot: 6
+	protected virtual ResourceID LDDEIJMLEJD() { }
+
+	// RVA: 0x6988EC4 Offset: 0x6988EC4 VA: 0x6988EC4
+	protected void NOLCLPMPMAD(int KPOPBJOJPNH, ref float CNHKMMFNBJG) { }
+
+	// RVA: 0x6989030 Offset: 0x6989030 VA: 0x6989030 Slot: 7
+	public virtual void MANEIKEJNKF(CKPLHKHCOHA DJFFHMHCKFM) { }
+
+	// RVA: 0x69890C4 Offset: 0x69890C4 VA: 0x69890C4
+	protected float CJKBBDPEDPD(HNKALMBMGOK OFJEOKKKENL) { }
+
+	// RVA: 0x69891D4 Offset: 0x69891D4 VA: 0x69891D4
+	protected float JMBMHKFLOIL(HNKALMBMGOK OFJEOKKKENL) { }
+
+	// RVA: 0x69892E4 Offset: 0x69892E4 VA: 0x69892E4 Slot: 8
+	public virtual void JAECJPNOKEL(HNKALMBMGOK OFJEOKKKENL) { }
+
+	// RVA: 0x698953C Offset: 0x698953C VA: 0x698953C Slot: 9
+	public virtual void NEOELJCBIFM(HNKALMBMGOK OFJEOKKKENL, float JFNNEFJACOK) { }
+
+	// RVA: 0x6989834 Offset: 0x6989834 VA: 0x6989834 Slot: 10
+	public virtual void OJFJFJOEGOM(HNKALMBMGOK OFJEOKKKENL) { }
+
+	// RVA: 0x69895B8 Offset: 0x69895B8 VA: 0x69895B8
+	protected void POJJGAMDDBC(HNKALMBMGOK OFJEOKKKENL, float JFNNEFJACOK) { }
+
+	// RVA: 0x6989A54 Offset: 0x6989A54 VA: 0x6989A54 Slot: 11
+	protected virtual void FMJEFHPJPDG(HNKALMBMGOK OFJEOKKKENL) { }
+
+	// RVA: 0x698993C Offset: 0x698993C VA: 0x698993C
+	protected void OCPGGDNGGED(HNKALMBMGOK OFJEOKKKENL, int IFEBNKNOCCH, float MFADCLLBMHB) { }
+
+	// RVA: 0x69894B4 Offset: 0x69894B4 VA: 0x69894B4
+	protected float OAIALPJOILK(HNKALMBMGOK OFJEOKKKENL) { }
+
+	// RVA: 0x6989AB0 Offset: 0x6989AB0 VA: 0x6989AB0 Slot: 12
+	protected virtual float MIKIPCOCNHB(HNKALMBMGOK OFJEOKKKENL) { }
+
+	// RVA: 0x6989B10 Offset: 0x6989B10 VA: 0x6989B10 Slot: 13
+	protected virtual bool KIDIKGEBAGO(HNKALMBMGOK OFJEOKKKENL) { }
+
+	// RVA: 0x6989B6C Offset: 0x6989B6C VA: 0x6989B6C Slot: 14
+	public virtual void PMBDGOBFGEM() { }
+}

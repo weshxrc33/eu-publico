@@ -1,0 +1,21 @@
+// Dll : Assembly-CSharp.dll
+// Namespace: message
+[ProtoContract]
+public enum NDJMBMCHIBL // TypeDefIndex: 2622
+{
+
+	// Fields
+	public int value__; // 0x0
+	public const NDJMBMCHIBL NONE_WARNING = 0;
+	public const NDJMBMCHIBL TOXIC_CONTENT = 1106;
+	public const NDJMBMCHIBL DIRTY_WORDS_CONTENT = 1107;
+	public const NDJMBMCHIBL POLITICAL_CONTENT = 1108;
+	public const NDJMBMCHIBL TOOL_FAQ_FAILURE = 2100;
+	public const NDJMBMCHIBL TOOL_SET_UGC_PARAMS_FAILURE = 2101;
+	public const NDJMBMCHIBL GET_SHORTTERM_HISTORY_FAILURE = 2102;
+	public const NDJMBMCHIBL DECODE_ARGUMENTS_FAILURE = 2103;
+	public const NDJMBMCHIBL INVALID_PERSONA_ID = 3000;
+	public const NDJMBMCHIBL ROOM_NOT_FOUND = 3101;
+	public const NDJMBMCHIBL PERSONA_NOT_FOUND = 3102;
+	public const NDJMBMCHIBL ROOM_ALREADY_EXISTS = 3103;
+}

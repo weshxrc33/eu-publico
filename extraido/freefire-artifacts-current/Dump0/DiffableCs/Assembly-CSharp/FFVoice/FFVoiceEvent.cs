@@ -1,0 +1,88 @@
+// Dll : Assembly-CSharp.dll
+// Namespace: FFVoice
+public enum FFVoiceEvent // TypeDefIndex: 1357
+{
+
+	// Fields
+	public int value__; // 0x0
+	public const FFVoiceEvent FFVoice_EVENT_INIT_OK = 0;
+	public const FFVoiceEvent FFVoice_EVENT_INIT_FAILED = 1;
+	public const FFVoiceEvent FFVoice_EVENT_JOIN_OK = 2;
+	public const FFVoiceEvent FFVoice_EVENT_JOIN_FAILED = 3;
+	public const FFVoiceEvent FFVoice_EVENT_LEAVED_ONE = 4;
+	public const FFVoiceEvent FFVoice_EVENT_LEAVED_ALL = 5;
+	public const FFVoiceEvent FFVoice_EVENT_PAUSED = 6;
+	public const FFVoiceEvent FFVoice_EVENT_RESUMED = 7;
+	public const FFVoiceEvent FFVoice_EVENT_SPEAK_SUCCESS = 8;
+	public const FFVoiceEvent FFVoice_EVENT_SPEAK_FAILED = 9;
+	public const FFVoiceEvent FFVoice_EVENT_RECONNECTING = 10;
+	public const FFVoiceEvent FFVoice_EVENT_RECONNECTED = 11;
+	public const FFVoiceEvent FFVoice_EVENT_REC_PERMISSION_STATUS = 12;
+	public const FFVoiceEvent FFVoice_EVENT_BGM_STOPPED = 13;
+	public const FFVoiceEvent FFVoice_EVENT_BGM_FAILED = 14;
+	public const FFVoiceEvent FFVoice_EVENT_OTHERS_MIC_ON = 16;
+	public const FFVoiceEvent FFVoice_EVENT_OTHERS_MIC_OFF = 17;
+	public const FFVoiceEvent FFVoice_EVENT_OTHERS_SPEAKER_ON = 18;
+	public const FFVoiceEvent FFVoice_EVENT_OTHERS_SPEAKER_OFF = 19;
+	public const FFVoiceEvent FFVoice_EVENT_OTHERS_VOICE_ON = 20;
+	public const FFVoiceEvent FFVoice_EVENT_OTHERS_VOICE_OFF = 21;
+	public const FFVoiceEvent FFVoice_EVENT_MY_MIC_LEVEL = 22;
+	public const FFVoiceEvent FFVoice_EVENT_MIC_CTR_ON = 23;
+	public const FFVoiceEvent FFVoice_EVENT_MIC_CTR_OFF = 24;
+	public const FFVoiceEvent FFVoice_EVENT_SPEAKER_CTR_ON = 25;
+	public const FFVoiceEvent FFVoice_EVENT_SPEAKER_CTR_OFF = 26;
+	public const FFVoiceEvent FFVoice_EVENT_LISTEN_OTHER_ON = 27;
+	public const FFVoiceEvent FFVoice_EVENT_LISTEN_OTHER_OFF = 28;
+	public const FFVoiceEvent FFVoice_EVENT_LOCAL_MIC_ON = 29;
+	public const FFVoiceEvent FFVoice_EVENT_LOCAL_MIC_OFF = 30;
+	public const FFVoiceEvent FFVoice_EVENT_LOCAL_SPEAKER_ON = 31;
+	public const FFVoiceEvent FFVoice_EVENT_LOCAL_SPEAKER_OFF = 32;
+	public const FFVoiceEvent FFVoice_EVENT_GRABMIC_START_OK = 33;
+	public const FFVoiceEvent FFVoice_EVENT_GRABMIC_START_FAILED = 34;
+	public const FFVoiceEvent FFVoice_EVENT_GRABMIC_STOP_OK = 35;
+	public const FFVoiceEvent FFVoice_EVENT_GRABMIC_STOP_FAILED = 36;
+	public const FFVoiceEvent FFVoice_EVENT_GRABMIC_REQUEST_OK = 37;
+	public const FFVoiceEvent FFVoice_EVENT_GRABMIC_REQUEST_FAILED = 38;
+	public const FFVoiceEvent FFVoice_EVENT_GRABMIC_REQUEST_WAIT = 39;
+	public const FFVoiceEvent FFVoice_EVENT_GRABMIC_RELEASE_OK = 40;
+	public const FFVoiceEvent FFVoice_EVENT_GRABMIC_RELEASE_FAILED = 41;
+	public const FFVoiceEvent FFVoice_EVENT_GRABMIC_ENDMIC = 42;
+	public const FFVoiceEvent FFVoice_EVENT_GRABMIC_NOTIFY_START = 43;
+	public const FFVoiceEvent FFVoice_EVENT_GRABMIC_NOTIFY_STOP = 44;
+	public const FFVoiceEvent FFVoice_EVENT_GRABMIC_NOTIFY_HASMIC = 45;
+	public const FFVoiceEvent FFVoice_EVENT_GRABMIC_NOTIFY_NOMIC = 46;
+	public const FFVoiceEvent FFVoice_EVENT_INVITEMIC_SETOPT_OK = 47;
+	public const FFVoiceEvent FFVoice_EVENT_INVITEMIC_SETOPT_FAILED = 48;
+	public const FFVoiceEvent FFVoice_EVENT_INVITEMIC_REQUEST_OK = 49;
+	public const FFVoiceEvent FFVoice_EVENT_INVITEMIC_REQUEST_FAILED = 50;
+	public const FFVoiceEvent FFVoice_EVENT_INVITEMIC_RESPONSE_OK = 51;
+	public const FFVoiceEvent FFVoice_EVENT_INVITEMIC_RESPONSE_FAILED = 52;
+	public const FFVoiceEvent FFVoice_EVENT_INVITEMIC_STOP_OK = 53;
+	public const FFVoiceEvent FFVoice_EVENT_INVITEMIC_STOP_FAILED = 54;
+	public const FFVoiceEvent FFVoice_EVENT_INVITEMIC_CAN_TALK = 55;
+	public const FFVoiceEvent FFVoice_EVENT_INVITEMIC_CANNOT_TALK = 56;
+	public const FFVoiceEvent FFVoice_EVENT_INVITEMIC_NOTIFY_CALL = 57;
+	public const FFVoiceEvent FFVoice_EVENT_INVITEMIC_NOTIFY_ANSWER = 58;
+	public const FFVoiceEvent FFVoice_EVENT_INVITEMIC_NOTIFY_CANCEL = 59;
+	public const FFVoiceEvent FFVoice_EVENT_SEND_MESSAGE_RESULT = 60;
+	public const FFVoiceEvent FFVoice_EVENT_MESSAGE_NOTIFY = 61;
+	public const FFVoiceEvent FFVoice_EVENT_SET_WHITE_USER_LIST_OK = 62;
+	public const FFVoiceEvent FFVoice_EVENT_SET_WHITE_USER_LIST_FAILED = 63;
+	public const FFVoiceEvent FFVoice_EVENT_KICK_RESULT = 64;
+	public const FFVoiceEvent FFVoice_EVENT_KICK_NOTIFY = 65;
+	public const FFVoiceEvent FFVoice_EVENT_FAREND_VOICE_LEVEL = 66;
+	public const FFVoiceEvent FFVoice_EVENT_OTHERS_BE_KICKED = 67;
+	public const FFVoiceEvent FFVoice_EVENT_SPEAK_RECORD_ON = 68;
+	public const FFVoiceEvent FFVoice_EVENT_SPEAK_RECORD_OFF = 69;
+	public const FFVoiceEvent FFVoice_EVENT_SPEAK_RECORD_RESET = 70;
+	public const FFVoiceEvent FFVoice_EVENT_EFFECT_PLAY_COMPLETE = 71;
+	public const FFVoiceEvent FFVoice_EVENT_SWITCH_OUTPUT = 75;
+	public const FFVoiceEvent FFVoice_EVENT_REPORT_AUDIO = 78;
+	public const FFVoiceEvent FFVoice_EVENT_SEND_REPORT_REQ_ACK = 79;
+	public const FFVoiceEvent FFVoice_EVENT_REPORT_AUDIO_SERVER_NOTIFY = 80;
+	public const FFVoiceEvent FFVoice_EVENT_REPORT_AUDIO_MASK_NOTIFY = 81;
+	public const FFVoiceEvent FFVoice_EVENT_REPORT_USER_AUDIO_FAILED = 82;
+	public const FFVoiceEvent FFVoice_EVENT_SEND_INTERRUPT_AIAGENT_REQ = 90;
+	public const FFVoiceEvent FFVoice_EVENT_RECV_INTERRUPT_AIAGENT_RSP = 91;
+	public const FFVoiceEvent FFVoice_EVENT_EOF = 1000;
+}

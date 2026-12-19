@@ -1,0 +1,11 @@
+{
+  "target": "Free Fire iOS 1.135.1 / build 2019121487",
+  "deviceVerified": false,
+  "patch": "Assembly-CSharp-patch-localconfig-preserved.bytes",
+  "localConfig": "localConfig-testcodepatch-resetGuest.json",
+  "patchSha256": "9bb0b38f075218bfb41783b524384a3813db932547c1c1a718c0967586a50f05",
+  "patchSize": 688854,
+  "fixes": ["COW.GameConfig::get_TestCodePatch", "COW.UIHudKillNotificationController::AddPendingNotificationToQueue", "COW.GameFacade::get_UIModelRole", "COW.GamePlay.Player::IsReallyInStealth", "COW.GamePlay.Player::get_LastAimingInfoFromWeapon", "COW.GamePlay.SceneEditBoxSelectTool::OnGUI"],
+  "sourceChange": "Mizze.cs no longer deletes localConfig.json or Assembly-CSharp-patch.bytes during OnGUI repaint",
+  "3105": "not generated: existing encrypted envelope requires its content key/private key"
+}

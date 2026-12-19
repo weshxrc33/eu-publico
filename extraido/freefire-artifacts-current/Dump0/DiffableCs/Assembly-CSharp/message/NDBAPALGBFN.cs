@@ -1,0 +1,94 @@
+// Dll : Assembly-CSharp.dll
+// Namespace: message
+public enum NDBAPALGBFN // TypeDefIndex: 2717
+{
+
+	// Fields
+	public uint value__; // 0x0
+	public const NDBAPALGBFN EGAMEMODE_NONE = 0;
+	public const NDBAPALGBFN EGAMEMODE_BattleRoyale = 1;
+	public const NDBAPALGBFN EGAMEMODE_SpeedRoyale = 2;
+	public const NDBAPALGBFN EGAMEMODE_FateRoyale = 3;
+	public const NDBAPALGBFN EGAMEMODE_SpeedRoyale_Zombie = 4;
+	public const NDBAPALGBFN EGAMEMODE_BattleRoyale_Zombie = 7;
+	public const NDBAPALGBFN EGAMEMODE_Casual_JanKenPon = 9;
+	public const NDBAPALGBFN EGAMEMODE_WinnerTakeAll = 11;
+	public const NDBAPALGBFN EGAMEMODE_Purge = 12;
+	public const NDBAPALGBFN EGAMEMODE_Reborn = 13;
+	public const NDBAPALGBFN EGAMEMODE_HookBrick = 14;
+	public const NDBAPALGBFN EGAMEMODE_CS = 15;
+	public const NDBAPALGBFN EGAMEMODE_BigHead = 16;
+	public const NDBAPALGBFN EGAMEMODE_SprayandPray = 17;
+	public const NDBAPALGBFN EGAMEMODE_Explosivejump = 18;
+	public const NDBAPALGBFN EGAMEMODE_Nighthunter = 19;
+	public const NDBAPALGBFN EGAMEMODE_Sharpshooter = 20;
+	public const NDBAPALGBFN EGAMEMODE_DGG = 21;
+	public const NDBAPALGBFN EGAMEMODE_TK = 22;
+	public const NDBAPALGBFN EGAMEMODE_TRAINNING = 23;
+	public const NDBAPALGBFN EGAMEMODE_TDM = 24;
+	public const NDBAPALGBFN EGAMEMODE_SnowMan = 25;
+	public const NDBAPALGBFN EGAMEMODE_ArmsRace = 26;
+	public const NDBAPALGBFN EGAMEMODE_Bomb = 27;
+	public const NDBAPALGBFN EGAMEMODE_Token = 28;
+	public const NDBAPALGBFN EGAMEMODE_Giant = 29;
+	public const NDBAPALGBFN EGAMEMODE_Reaper = 30;
+	public const NDBAPALGBFN EGAMEMODE_AttackOnHead = 31;
+	public const NDBAPALGBFN EGAMEMODE_Control = 32;
+	public const NDBAPALGBFN EGAMEMODE_Banknote = 33;
+	public const NDBAPALGBFN EGAMEMODE_TeamArmsRace = 34;
+	public const NDBAPALGBFN EGAMEMODE_ADSpace = 35;
+	public const NDBAPALGBFN EGAMEMODE_CSStrikeOut = 36;
+	public const NDBAPALGBFN EGAMEMODE_Werewolves = 37;
+	public const NDBAPALGBFN EGAMEMODE_Party = 38;
+	public const NDBAPALGBFN EGAMEMODE_FourSymbols = 39;
+	public const NDBAPALGBFN EGAMEMODE_TutorialBR = 40;
+	public const NDBAPALGBFN EGAMEMODE_TutorialCS = 41;
+	public const NDBAPALGBFN EGAMEMODE_GuildWar = 42;
+	public const NDBAPALGBFN EGAMEMODE_FightClub = 43;
+	public const NDBAPALGBFN EGAMEMODE_RushingPets = 44;
+	public const NDBAPALGBFN EGAMEMODE_UGCParty = 45;
+	public const NDBAPALGBFN EGAMEMODE_UGC = 46;
+	public const NDBAPALGBFN EGAMEMODE_DMM = 47;
+	public const NDBAPALGBFN EGAMEMODE_FateRoyale_CombineWeapon = 48;
+	public const NDBAPALGBFN EGAMEMODE_LWSO_1V1 = 49;
+	public const NDBAPALGBFN EGAMEMODE_Ludo = 50;
+	public const NDBAPALGBFN EGAMEMODE_HappyFriday = 51;
+	public const NDBAPALGBFN EGAMEMODE_HardCoreCS = 52;
+	public const NDBAPALGBFN EGAMEMODE_UGCCommon = 53;
+	public const NDBAPALGBFN EGAMEMODE_UGCCommon_Dev1 = 54;
+	public const NDBAPALGBFN EGAMEMODE_BattleRoyale_Zombie_Plus = 55;
+	public const NDBAPALGBFN EGAMEMODE_SingersB = 56;
+	public const NDBAPALGBFN EGAMEMODE_FlagBattle = 57;
+	public const NDBAPALGBFN EGAMEMODE_UGCInfection = 58;
+	public const NDBAPALGBFN EGAMEMODE_ForceTutorialGame = 59;
+	public const NDBAPALGBFN EGAMEMODE_Fate_Random = 60;
+	public const NDBAPALGBFN EGAMEMODE_PDM = 61;
+	public const NDBAPALGBFN EGAMEMODE_SOCIAL = 62;
+	public const NDBAPALGBFN EGAMEMODE_HuntingGround = 63;
+	public const NDBAPALGBFN EGAMEMODE_Football = 64;
+	public const NDBAPALGBFN EGAMEMODE_PDMHeadShot = 65;
+	public const NDBAPALGBFN EGAMEMODE_PDMSniper = 66;
+	public const NDBAPALGBFN EGAMEMODE_PDMShotgun = 67;
+	public const NDBAPALGBFN EGAMEMODE_PDMAKIMBO = 68;
+	public const NDBAPALGBFN EGAMEMODE_PDMPistol = 69;
+	public const NDBAPALGBFN EGAMEMODE_PDMColdSteel = 70;
+	public const NDBAPALGBFN EGAMEMODE_PDMEJ = 71;
+	public const NDBAPALGBFN EGAMEMODE_HuntingGroundSnow = 72;
+	public const NDBAPALGBFN EGAMEMODE_LoneWolfMulti = 73;
+	public const NDBAPALGBFN EGAMEMODE_LoneWolfSpecial = 74;
+	public const NDBAPALGBFN EGAMEMODE_VerticleView = 77;
+	public const NDBAPALGBFN EGAMEMODE_CSDualActiveSkill = 78;
+	public const NDBAPALGBFN EGAMEMODE_Metropolis = 79;
+	public const NDBAPALGBFN EGAMEMODE_PVE_Infinite = 80;
+	public const NDBAPALGBFN EGAMEMODE_PVE_UGC_Alternate = 81;
+	public const NDBAPALGBFN EGAMEMODE_FPPCS = 82;
+	public const NDBAPALGBFN EGAMEMODE_LobbySocialArea = 83;
+	public const NDBAPALGBFN EGAMEMODE_CollectionTrial = 84;
+	public const NDBAPALGBFN EGAMEMODE_HEXBR = 85;
+	public const NDBAPALGBFN EGAMEMODE_HEXCS = 86;
+	public const NDBAPALGBFN EGAMEMODE_HippoCrisis = 88;
+	public const NDBAPALGBFN EGAMEMODE_HippoCrisis_Tutorial = 89;
+	public const NDBAPALGBFN EGAMEMODE_BR_CABINWAITING_TEST = 99;
+	public const NDBAPALGBFN EGAMEMODE_FateRoyale_Fast = 201;
+	public const NDBAPALGBFN EGAMEMODE_OFFLINE_TRAINING = 301;
+}

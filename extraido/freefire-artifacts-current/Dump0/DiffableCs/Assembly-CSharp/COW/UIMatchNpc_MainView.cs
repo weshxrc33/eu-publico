@@ -1,0 +1,184 @@
+// Dll : Assembly-CSharp.dll
+// Namespace: COW
+public class UIMatchNpc_MainView : UIBaseView // TypeDefIndex: 30748
+{
+
+	// Fields
+	public UINetworkTexture Left_TextureTitle; // 0x88
+	public UIButton Left_RuleBtn; // 0x90
+	public UISprite Left_OpenTime; // 0x98
+	public UILabel Left_OpenTimeLabel; // 0xA0
+	public UIButton Right_BtnClose; // 0xA8
+	public UISprite Right_CloseBtnSprite; // 0xB0
+	public UIGrid GridLeftBtns; // 0xB8
+	public UIButton Left_MissionEntrance; // 0xC0
+	public UINetworkTexture MissionEntrance_Texture; // 0xC8
+	public UISprite TotalProcessFront; // 0xD0
+	public GameObject TotalProcessEffect; // 0xD8
+	public UINetworkTexture LNpcCharacterTexture; // 0xE0
+	public GameObject LNpcName; // 0xE8
+	public UINetworkTexture LNpcIsUserTag; // 0xF0
+	public UINetworkTexture LNpcWinIcon; // 0xF8
+	public UILabel LNpcProcessLabel; // 0x100
+	public GameObject LNpcProcessEffect; // 0x108
+	public GameObject LNpcCountDown; // 0x110
+	public UICountDownLabel LNpcCounDownTimeLabel; // 0x118
+	public UIButton LNpcCountDownTipsBtn; // 0x120
+	public UINetworkTexture LNpcSingleDialogBgTexture; // 0x128
+	public UILabel LNpcSingleDialogLabel; // 0x130
+	public TypewriterEffect LNpcSingleDialogLabelEffect; // 0x138
+	public GameObject LNpcSingleDialogContainer; // 0x140
+	public UISprite LNpcProcessFront; // 0x148
+	public UINetworkTexture RNpcCharacterTexture; // 0x150
+	public GameObject RNpcName; // 0x158
+	public UINetworkTexture RNpcIsUserTag; // 0x160
+	public UINetworkTexture RNpcWinIcon; // 0x168
+	public UILabel RNpcProcessLabel; // 0x170
+	public GameObject RNpcProcessEffect; // 0x178
+	public UISprite RNpcProcessFront; // 0x180
+	public GameObject RNpcCountDown; // 0x188
+	public UICountDownLabel RNpcCounDownTimeLabel; // 0x190
+	public UIButton RNpcCountDownTipsBtn; // 0x198
+	public GameObject RNpcSingleDialogContainer; // 0x1A0
+	public UILabel RNpcSingleDialogLabel; // 0x1A8
+	public TypewriterEffect RNpcSingleDialogLabelEffect; // 0x1B0
+	public UINetworkTexture RNpcSingleDialogBgTexture; // 0x1B8
+	public UINetworkTexture LNpcNameBg; // 0x1C0
+	public UINetworkTexture AddTokenBtnTextureBg; // 0x1C8
+	public UIButton AddTokenNormalBtn; // 0x1D0
+	public UINetworkTexture DivideProcessIcon; // 0x1D8
+	public UINetworkTexture ShowResultBtnTextureBg; // 0x1E0
+	public UIButton ShowResultNormalBtn; // 0x1E8
+	public UINetworkTexture TextureBg; // 0x1F0
+	public TweenColor TextureBgTweenColor; // 0x1F8
+	public GameObject SpecialDialogContainer; // 0x200
+	public UINetworkTexture SpecialDialogBg; // 0x208
+	public UINetworkTexture RoundEndNoticeBg; // 0x210
+	public UILabel SpecialDialogLSpeakerName; // 0x218
+	public UINetworkTexture SpecialDialogLSpeakeNameBg; // 0x220
+	public UINetworkTexture TPNextBtnIcon; // 0x228
+	public Animation TpNextBtnEffectAim; // 0x230
+	public UIButton TPNextDialogBtn; // 0x238
+	public UIButton RepeatRewardBox; // 0x240
+	public UINetworkTexture RepeatRewardBoxTexture; // 0x248
+	public UILabel TotalProcessTotalLabel; // 0x250
+	public UISprite CentreTokenCount; // 0x258
+	public UILabel CentreTokenNum; // 0x260
+	public UINetworkTexture RNpcNameBg; // 0x268
+	public UIProgressBar RNpcProcessBar; // 0x270
+	public UISprite RNpcProcessBg; // 0x278
+	public UIProgressBar LNpcProcessBar; // 0x280
+	public UISprite LNpcProcessBg; // 0x288
+	public UILabel SpecialDialogLabel; // 0x290
+	public TypewriterEffect SpecialDialogTypeWriterEffect; // 0x298
+	public UINetworkTexture SpecialDialogRSpeakerNameBg; // 0x2A0
+	public UILabel SpecialDialogRSpeakerName; // 0x2A8
+	public UISprite TotalProcessBg; // 0x2B0
+	public UIProgressBar TotalProcessBar; // 0x2B8
+	public UINetworkTexture MissionTextureRedDot; // 0x2C0
+	public UINetworkTexture Right_CloseBtnTexture; // 0x2C8
+	public Transform BoxRewardItemContranier; // 0x2D0
+	public UINetworkTexture ShowResultBtnTextureBg_Rectangle; // 0x2D8
+	public UINetworkTexture AddTokenUnNormalTexture; // 0x2E0
+	public UIButton AddTokenUnNormalBtn; // 0x2E8
+	public UINetworkTexture RNpcProcessBg_SpecialTexture; // 0x2F0
+	public UIProgressBar RnpcProcessSpecialBar; // 0x2F8
+	public UINetworkTexture RNpcProcessFront_SpecialTexture; // 0x300
+	public UINetworkTexture LNpcProcessBg_SpecialTexture; // 0x308
+	public UIProgressBar LnpcProcessSpecialBar; // 0x310
+	public UINetworkTexture LNpcProcessFront_SpecialTexture; // 0x318
+	public UISprite MissionSpriteRedDot; // 0x320
+	public UINetworkTexture TotalProcessBg_Texture; // 0x328
+	public UINetworkTexture TotalProcessFront_Texture; // 0x330
+	public UIProgressBar TotalProcess_TextureBar; // 0x338
+	public UINetworkTexture FinishedTurnRedTextureTips; // 0x340
+	public GameObject FinishedTurnRedSpriteTips; // 0x348
+	public UIButton ShowResultBtn_Rectangle; // 0x350
+	public UISprite RepeatRedDotSprite; // 0x358
+	public UINetworkTexture RepeatRewardTextureRedDot; // 0x360
+	public GameObject TurnFinished; // 0x368
+	public UIPanel GuidePanel; // 0x370
+	public GameObject AddTokenBtnEffect; // 0x378
+	public TweenPosition AddTokenFlyInEffect; // 0x380
+	public GameObject AddTokenFlyInNormalEffect; // 0x388
+	public Transform Left_NpcName; // 0x390
+	public Transform LNpcProcessContainer; // 0x398
+	public Transform Right_NpcName; // 0x3A0
+	public Transform RNpcProcessContainer; // 0x3A8
+	public GameObject NpcUpGradeEffect; // 0x3B0
+	public GameObject PlayerUpgradeEffect; // 0x3B8
+	public GameObject RNpcTurnFinishedFlyNormalEffect; // 0x3C0
+	public TweenPosition RNpcTurnFinishedFlyEffect; // 0x3C8
+	public TweenPosition LNpcTurnFinishedFlyEffect; // 0x3D0
+	public GameObject LNpcTurnFinishedFlyInNormalEffect; // 0x3D8
+	public Transform Right_TotalProcess; // 0x3E0
+	public Transform Right_Npc; // 0x3E8
+	public Transform Left_Npc; // 0x3F0
+	public GameObject RNpcProcessUpNormalEffect; // 0x3F8
+	public GameObject LNpcProcessUpNormalEffect; // 0x400
+	public Animation Content; // 0x408
+	public Transform RepeatRewardPopWndTranform; // 0x410
+	public UINetworkTexture LNpcSingleDialogNextBtnTexture; // 0x418
+	public UINetworkTexture RNpcSingleDialogNextBtnTexture; // 0x420
+	public GameObject RepeatRewardEffect; // 0x428
+	public GameObject repeatRewardNormalEffect; // 0x430
+	public GameObject NpcUpGradeNormalEffect; // 0x438
+	public GameObject PlayerUpgradeNormalEffect; // 0x440
+	public GameObject AddTokenBtnNormalEffect; // 0x448
+	public GameObject ShowResultBtnEffect; // 0x450
+	public GameObject ShowResultBtnNormalEffect; // 0x458
+	public GameObject AddTokenContainer; // 0x460
+	public UILabel AddTokenBtnLabel; // 0x468
+	public UILabel ShowResultBtnLabel; // 0x470
+	public UINetworkTexture TitleProcessDescTexture; // 0x478
+	public GameObject AsideBg; // 0x480
+	public UILabel AsideLabel; // 0x488
+	public TypewriterEffect AsideTypewriterEffect; // 0x490
+	public UIButton BgDialogClick; // 0x498
+	public Animation CenterContainer; // 0x4A0
+	public GameObject TwoPersonTalkContainer; // 0x4A8
+	public UIButton NarragationNextBtn; // 0x4B0
+	public UINetworkTexture NarragationNextBtnIcon; // 0x4B8
+	public GameObject RNpcCountDownFinished; // 0x4C0
+	public UIButton RNpcCountDownFinishedTipsBtn; // 0x4C8
+	public GameObject LNpcCountDownFinished; // 0x4D0
+	public UIButton LNpcCountDownFinishedTipsBtn; // 0x4D8
+	public UIButton RNpcSingleDialogClickMask; // 0x4E0
+	public UIButton LNpcSingleDialogClickMask; // 0x4E8
+	public UIButton LNpcSingleDialogNextBtn; // 0x4F0
+	public UIButton RNpcSingleDialogNextBtn; // 0x4F8
+	public UISprite RNpcCountDownIcon; // 0x500
+	public UILabel RNpcCountDownFinishedLabel; // 0x508
+	public UISprite RNpcCountDownTipsIcon; // 0x510
+	public UISprite RNpcCountDownUnFinishedIcon; // 0x518
+	public UISprite RNpcCountDownTipsUnFinishedIcon; // 0x520
+	public UILabel LNpcCountDownFinishLabel; // 0x528
+	public UISprite LNpcCountDownFinishedIcon; // 0x530
+	public UISprite LNpcCountDownTipsUnFinishedIcon; // 0x538
+	public UISprite LNpcCountDownUnFinishedIcon; // 0x540
+	public UISprite LNpcCountDownTipsIcon; // 0x548
+	public GameObject RNpcUpgradeBarEffect; // 0x550
+	public GameObject LNpcUpGradeBarEffect; // 0x558
+	public GameObject BgEffect; // 0x560
+	public GameObject RNpcUpgradeBarNormalEffect; // 0x568
+	public GameObject LNpcUpGradeBarNormalEffect; // 0x570
+	public UILabel RepeatRewardCliamNum; // 0x578
+	public UILabel RepeatRewardProcessNum; // 0x580
+	public UILabel MissionEntranceLabel; // 0x588
+	public UISprite Mask; // 0x590
+	public GameObject DivideProcessIconEffect; // 0x598
+	public GameObject Left_ExtraEntrance; // 0x5A0
+	public Transform TokenTrans; // 0x5A8
+	public UIButton SkipBtn; // 0x5B0
+
+	// Methods
+
+	// RVA: 0x53177FC Offset: 0x53177FC VA: 0x53177FC Slot: 4
+	protected override void OnInit(Transform holder) { }
+
+	// RVA: 0x5319B70 Offset: 0x5319B70 VA: 0x5319B70
+	public void .ctor() { }
+
+	// RVA: 0x5319B78 Offset: 0x5319B78 VA: 0x5319B78
+	public void <>iFixBaseProxy_OnInit(Transform P0) { }
+}

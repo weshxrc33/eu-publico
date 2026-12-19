@@ -1,0 +1,14 @@
+// Dll : Assembly-CSharp.dll
+// Namespace: message
+public enum OLNAIPAOFJK // TypeDefIndex: 3214
+{
+
+	// Fields
+	public uint value__; // 0x0
+	public const OLNAIPAOFJK ESUMMONED_COFFIN_STATE_NONE = 0;
+	public const OLNAIPAOFJK ESUMMONED_COFFIN_STATE_CREATE = 1;
+	public const OLNAIPAOFJK ESUMMONED_COFFIN_STATE_OPENED = 2;
+	public const OLNAIPAOFJK ESUMMONED_COFFIN_STATE_DESTROY = 3;
+	public const OLNAIPAOFJK ESUMMONED_COFFIN_STATE_CLOSED_BEFORE_OPEN = 4;
+	public const OLNAIPAOFJK ESUMMONED_COFFIN_STATE_CLOSED_AFTER_OPEN = 5;
+}

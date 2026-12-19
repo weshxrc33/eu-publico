@@ -1,0 +1,53 @@
+// Dll : Assembly-CSharp.dll
+// Namespace: COW.GamePlay
+internal static class MMMPKGOOLML // TypeDefIndex: 35632
+{
+
+	// Methods
+
+	// RVA: 0x6424D24 Offset: 0x6424D24 VA: 0x6424D24
+	public static uint AKODAMEIIHF(AttackableEntity CCPIDIPIAJB) { }
+
+	// RVA: 0x6424F90 Offset: 0x6424F90 VA: 0x6424F90
+	public static JCLCCLCFPOO FDEEJJHMCCK(AttackableEntity CCPIDIPIAJB) { }
+
+	[IDTag(1)]
+	// RVA: 0x6424C98 Offset: 0x6424C98 VA: 0x6424C98
+	public static AttackableEntity ELJIGJLGCEF(uint FEDOHDBABEP, uint MGLNGCPFCNP) { }
+
+	[IDTag(0)]
+	// RVA: 0x6425078 Offset: 0x6425078 VA: 0x6425078
+	public static AttackableEntity ELJIGJLGCEF(JCLCCLCFPOO NFGODEOKJDM, uint MGLNGCPFCNP) { }
+
+	// RVA: 0x64251C8 Offset: 0x64251C8 VA: 0x64251C8
+	public static Vehicle OOMIMNKEGOF(uint MGLNGCPFCNP) { }
+
+	// RVA: 0x64252B8 Offset: 0x64252B8 VA: 0x64252B8
+	public static FPBKNPIKBCA BIJOBELFFIG(ushort OFHHJCMGMFN) { }
+
+	[IDTag(1)]
+	// RVA: 0x642554C Offset: 0x642554C VA: 0x642554C
+	public static FPBKNPIKBCA ADPLOIGJGIC(ushort OFHHJCMGMFN) { }
+
+	[IDTag(0)]
+	// RVA: 0x64255E0 Offset: 0x64255E0 VA: 0x64255E0
+	public static FPBKNPIKBCA ADPLOIGJGIC(INLOKDLLJIC CNBJENCPENB) { }
+
+	[IDTag(2)]
+	// RVA: 0x6425710 Offset: 0x6425710 VA: 0x6425710
+	public static LevelMissileBase ODFINKEKDMI(uint MABNMDCDBOG, CDACMODNDFP OCFDBCCIICA, ushort OFHHJCMGMFN) { }
+
+	[IDTag(1)]
+	// RVA: 0x64257E8 Offset: 0x64257E8 VA: 0x64257E8
+	public static LevelMissileBase ODFINKEKDMI(string AJMECPJJKMB, CDACMODNDFP OCFDBCCIICA, ushort OFHHJCMGMFN) { }
+
+	[IDTag(0)]
+	// RVA: 0x64259FC Offset: 0x64259FC VA: 0x64259FC
+	public static LevelMissileBase ODFINKEKDMI(string AJMECPJJKMB, ResourceID BPKHAGEHPGH, FPBKNPIKBCA MKMFPEHLKJD) { }
+
+	// RVA: 0x6425B60 Offset: 0x6425B60 VA: 0x6425B60
+	internal static EGDCNIEFFOI LNAJNONGCHE(LevelMissileBase HJPGAINMBDF, KLPIDNACCOF GMDLNNBJEIN) { }
+
+	// RVA: 0x6425D18 Offset: 0x6425D18 VA: 0x6425D18
+	internal static void NBDBJJOOHNI(LevelMissileBase HJPGAINMBDF, KLPIDNACCOF GMDLNNBJEIN) { }
+}

@@ -1,0 +1,91 @@
+// Dll : Assembly-CSharp.dll
+// Namespace: message
+public enum LNFELHCKKOJ // TypeDefIndex: 2917
+{
+
+	// Fields
+	public uint value__; // 0x0
+	public const LNFELHCKKOJ EGeneralSpawnPointType_Invalid = 0;
+	public const LNFELHCKKOJ EGeneralSpawnPointType_AirDrop = 1;
+	public const LNFELHCKKOJ EGeneralSpawnPointType_BooyahBountyRankingStatue = 2;
+	public const LNFELHCKKOJ EGeneralSpawnPointType_BountyBox = 3;
+	public const LNFELHCKKOJ EGeneralSpawnPointType_WeRunBox = 4;
+	public const LNFELHCKKOJ EGeneralSpawnPointType_TechBuildGroup = 5;
+	public const LNFELHCKKOJ EGeneralSpawnPointType_TechBuildPoint = 6;
+	public const LNFELHCKKOJ EGeneralSpawnPointType_SafeZoneController = 7;
+	public const LNFELHCKKOJ EGeneralSpawnPointType_MapScanMachine = 8;
+	public const LNFELHCKKOJ EGeneralSpawnPointType_SensorBeacon = 9;
+	public const LNFELHCKKOJ EGeneralSpawnPointType_Hypercrate = 10;
+	public const LNFELHCKKOJ EGeneralSpawnPointType_MushroomGenerator = 11;
+	public const LNFELHCKKOJ EGeneralSpawnPointType_KingSword = 12;
+	public const LNFELHCKKOJ EGeneralSpawnPointType_General = 13;
+	public const LNFELHCKKOJ EGeneralSpawnPointType_EighthCSTrainEffect = 14;
+	public const LNFELHCKKOJ EGeneralSpawnPointType_EighthCSTrainAirdrop = 15;
+	public const LNFELHCKKOJ EGeneralSpawnPointType_EighthCSTrainSkyTrain = 16;
+	public const LNFELHCKKOJ EGeneralSpawnPointType_EighthCSTrainFireworkPoint = 17;
+	public const LNFELHCKKOJ EGeneralSpawnPointType_ItemGeneratorSpawnPoint = 18;
+	public const LNFELHCKKOJ EGeneralSpawnPointType_BountyPost = 19;
+	public const LNFELHCKKOJ EGeneralSpawnPointType_2NBGP_BloodMoon = 20;
+	public const LNFELHCKKOJ EGeneralSpawnPointType_2NBGP_BigItems = 21;
+	public const LNFELHCKKOJ EGeneralSpawnPointType_BuffPoint = 22;
+	public const LNFELHCKKOJ EGeneralSpawnPointType_2NBGPCampBuff = 23;
+	public const LNFELHCKKOJ EGeneralSpawnPointType_2NBGPMeteorite = 24;
+	public const LNFELHCKKOJ EGeneralSpawnPointType_2NBGP_BloodMoonLoot = 25;
+	public const LNFELHCKKOJ EGeneralSpawnPointType_2NBGPTreeHoleEntrance = 26;
+	public const LNFELHCKKOJ EGeneralSpawnPointType_2NBGPTreeHole = 27;
+	public const LNFELHCKKOJ EGeneralSpawnPointType_2NBGP_BloodMoonAirdrop = 28;
+	public const LNFELHCKKOJ EGeneralSpawnPointType_HitAndExplodeGifxBox = 29;
+	public const LNFELHCKKOJ EGeneralSpawnPointType_LotusLamp = 30;
+	public const LNFELHCKKOJ EGeneralSpawnPointType_GhostCircle = 31;
+	public const LNFELHCKKOJ EGeneralSpawnPointType_Ghost = 32;
+	public const LNFELHCKKOJ EGeneralSpawnPointType_DarkCircle = 33;
+	public const LNFELHCKKOJ EGeneralSpawnPointType_BigItemLootPoint = 34;
+	public const LNFELHCKKOJ EGeneralSpawnPointType_SnowSlideWay = 35;
+	public const LNFELHCKKOJ EGeneralSpawnPointType_FireDragon = 36;
+	public const LNFELHCKKOJ EGeneralSpawnPointType_WLGP25Deer = 37;
+	public const LNFELHCKKOJ EGeneralSpawnPointType_UndergroundTreasury = 38;
+	public const LNFELHCKKOJ EGeneralSpawnPointType_UndergroundTreasury_Loot = 39;
+	public const LNFELHCKKOJ EGeneralSpawnPointType_UndergroundTreasury_AdvLoot = 40;
+	public const LNFELHCKKOJ EGeneralSpawnPointType_UndergroundTreasury_Box = 41;
+	public const LNFELHCKKOJ EGeneralSpawnPointType_Trea25_DigSand = 42;
+	public const LNFELHCKKOJ EGeneralSpawnPointType_CarniAlokShow = 43;
+	public const LNFELHCKKOJ EGeneralSpawnPointType_CarniPantherTruck = 44;
+	public const LNFELHCKKOJ EGeneralSpawnPointType_CarniFireworks = 45;
+	public const LNFELHCKKOJ EGeneralSpawnPointType_CSCommonLevelForce = 46;
+	public const LNFELHCKKOJ EGeneralSpawnPointType_CSCommonPureModel = 47;
+	public const LNFELHCKKOJ EGeneralSpawnPointType_CarniDanceLoot = 48;
+	public const LNFELHCKKOJ EGeneralSpawnPointType_TeamGatherPoint = 49;
+	public const LNFELHCKKOJ EGeneralSpawnPointType_BlueTears_Island = 50;
+	public const LNFELHCKKOJ EGeneralSpawnPointType_BlueTears_FishingPool = 51;
+	public const LNFELHCKKOJ EGeneralSpawnPointType_BlueTears_Bubbles = 52;
+	public const LNFELHCKKOJ EGeneralSpawnPointType_SunMoon = 53;
+	public const LNFELHCKKOJ EGeneralSpawnPointType_BlueTears_BubblesLand = 54;
+	public const LNFELHCKKOJ EGeneralSpawnPointType_BlueTears_WhaleStartPos = 55;
+	public const LNFELHCKKOJ EGeneralSpawnPointType_BlueTears_WhaleEndPos = 56;
+	public const LNFELHCKKOJ EGeneralSpawnPointType_GB_GP_SoccerGoal = 57;
+	public const LNFELHCKKOJ EGeneralSpawnPointType_BRCommonLevelForce = 58;
+	public const LNFELHCKKOJ EGeneralSpawnPointType_BlueTears_IslandEntry = 59;
+	public const LNFELHCKKOJ EGeneralSpawnPointType_FoldWingMachine = 60;
+	public const LNFELHCKKOJ EGeneralSpawnPointType_DynamicLoot = 61;
+	public const LNFELHCKKOJ EGeneralSpawnPointType_BlueTears_Teleport = 62;
+	public const LNFELHCKKOJ EGeneralSpawnPointType_BlueTears_Box = 63;
+	public const LNFELHCKKOJ EGeneralSpawnPointType_POIMission = 64;
+	public const LNFELHCKKOJ EGeneralSpawnPointType_Fragment = 65;
+	public const LNFELHCKKOJ EGeneralSpawnPointType_BounceCoin = 66;
+	public const LNFELHCKKOJ EGeneralSpawnPointType_POIMissionFinishLoot = 67;
+	public const LNFELHCKKOJ EGeneralSpawnPointType_POIMissionJumpPad = 68;
+	public const LNFELHCKKOJ EGeneralSpawnPointType_PhyXShieldCustom = 69;
+	public const LNFELHCKKOJ EGeneralSpawnPointType_FinishLootStartPoint = 70;
+	public const LNFELHCKKOJ EGeneralSpawnPointType_NBSwing = 71;
+	public const LNFELHCKKOJ EGeneralSpawnPointType_NBREOrangeFox = 72;
+	public const LNFELHCKKOJ EGeneralSpawnPointType_JS_GP_Anomaly = 73;
+	public const LNFELHCKKOJ EGeneralSpawnPointType_BRWaggorPickup = 74;
+	public const LNFELHCKKOJ EGeneralSpawnPointType_AirVortex = 75;
+	public const LNFELHCKKOJ EGeneralSpawnPointType_InteractionPlatform = 76;
+	public const LNFELHCKKOJ EGeneralSpawnPointType_ActivityBuild = 77;
+	public const LNFELHCKKOJ EGeneralSpawnPointType_NPSpeedRunway = 78;
+	public const LNFELHCKKOJ EGeneralSpawnPointType_OccupyPoint_WL26_GP = 79;
+	public const LNFELHCKKOJ EGeneralSpawnPointType_AirCoin = 80;
+	public const LNFELHCKKOJ EGeneralSpawnPointType_NPCyberMushroom = 81;
+	public const LNFELHCKKOJ EGeneralSpawnPointType_IceWallEquipmentForbiddenZone = 82;
+}

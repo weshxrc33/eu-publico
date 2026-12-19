@@ -1,0 +1,61 @@
+// Dll : Assembly-CSharp.dll
+// Namespace: COW.GamePlay
+internal class GEAKAEFDPID // TypeDefIndex: 36853
+{
+
+	// Fields
+	protected NetworkAIPawn BOKIFJDOJLO; // 0x10
+	protected KCDINBPJGMC LFLNGJLHICI; // 0x18
+	protected Queue<KCDINBPJGMC> PCOIKDNOKNB; // 0x20
+	public KBODGPBHFJH MMPPBPPLFHJ; // 0x28
+	public int BNJHGFDNKHF; // 0x30
+	public List<KBODGPBHFJH> PGKPNEAENJM; // 0x38
+
+	// Properties
+	public NetworkAIPawn OJFPLOFMLHL { get; }
+	public KCDINBPJGMC MCEMNNIFMFB { get; }
+
+	// Methods
+
+	// RVA: 0x69E4988 Offset: 0x69E4988 VA: 0x69E4988
+	public NetworkAIPawn NKAEGKDHLPP() { }
+
+	// RVA: 0x69D7374 Offset: 0x69D7374 VA: 0x69D7374
+	public KCDINBPJGMC ACGNHMHDIFD() { }
+
+	// RVA: 0x69E49E8 Offset: 0x69E49E8 VA: 0x69E49E8
+	public void .ctor(NetworkAIPawn CPPADHGBCEG) { }
+
+	// RVA: 0x69E4E50 Offset: 0x69E4E50 VA: 0x69E4E50
+	public void ABHCFALJGHO() { }
+
+	// RVA: 0x69E4AA8 Offset: 0x69E4AA8 VA: 0x69E4AA8
+	private void BHOPHIFAEAP() { }
+
+	// RVA: 0x69E4EB0 Offset: 0x69E4EB0 VA: 0x69E4EB0
+	public void BKFDBJJFOAC(float JFNNEFJACOK) { }
+
+	// RVA: 0x69E53EC Offset: 0x69E53EC VA: 0x69E53EC
+	public void ALLALNBKEDL(KCDINBPJGMC HBAHIEJKMEI) { }
+
+	// RVA: 0x69E4F90 Offset: 0x69E4F90 VA: 0x69E4F90
+	private void JPKDDLDHCNG(KCDINBPJGMC HBAHIEJKMEI) { }
+
+	// RVA: 0x69E5678 Offset: 0x69E5678 VA: 0x69E5678
+	public KBODGPBHFJH LJGMLDPGHEO(int FOAFECACGKC) { }
+
+	// RVA: 0x69E57B8 Offset: 0x69E57B8 VA: 0x69E57B8
+	public void FFBDKKEHGDJ(KBODGPBHFJH OFJEOKKKENL) { }
+
+	// RVA: 0x69E47E8 Offset: 0x69E47E8 VA: 0x69E47E8
+	public void EFHNKIFCJEM(int FOAFECACGKC) { }
+
+	// RVA: 0x69E55D8 Offset: 0x69E55D8 VA: 0x69E55D8
+	public bool NBBIOLLNOMJ() { }
+
+	// RVA: 0x69E58EC Offset: 0x69E58EC VA: 0x69E58EC
+	public bool IHFACCKMAEH(HFNHHJILEMM AHEDNOENMKP) { }
+
+	// RVA: 0x69D7194 Offset: 0x69D7194 VA: 0x69D7194
+	public void GCJODEGDECF() { }
+}

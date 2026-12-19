@@ -1,0 +1,90 @@
+// Dll : Assembly-CSharp.dll
+// Namespace: message
+internal class JIIDLNKDKAG // TypeDefIndex: 6074
+{
+
+	// Fields
+	private const float MFPMKNHALAJ = 100;
+	private const float ADHMMJEAHLB = 0.001;
+	private const float OJPJNLHFEEO = 1000;
+	private const float FGJGMNCJFKC = 0.0001;
+	private const float LKELMEBJOCH = 1000;
+	private const float GFGGFNJJJIB = 0.0001;
+
+	// Methods
+
+	// RVA: 0x388688C Offset: 0x388688C VA: 0x388688C
+	public static float FIANLOAOBEJ(byte JMOLMAGJKHJ) { }
+
+	// RVA: 0x38868AC Offset: 0x38868AC VA: 0x38868AC
+	public static DBJDFHCKIDA NKDPIGJPMFM(Vector3 LMMICKKKMFH) { }
+
+	// RVA: 0x3886B78 Offset: 0x3886B78 VA: 0x3886B78
+	public static Vector3 LJDKCALGANC(DBJDFHCKIDA LMMICKKKMFH) { }
+
+	// RVA: 0x3886BB8 Offset: 0x3886BB8 VA: 0x3886BB8
+	public static PODAPNCBMCL POIEPLLBLNI(Vector3 LMMICKKKMFH) { }
+
+	// RVA: 0x3886E8C Offset: 0x3886E8C VA: 0x3886E8C
+	public static Vector3 NLCENKGIPFL(PODAPNCBMCL LMMICKKKMFH) { }
+
+	// RVA: 0x3886EC0 Offset: 0x3886EC0 VA: 0x3886EC0
+	public static PODAPNCBMCL KILMCKLIEIF(Vector2 LMMICKKKMFH) { }
+
+	// RVA: 0x3887194 Offset: 0x3887194 VA: 0x3887194
+	public static Vector2 MDNJECLKBED(PODAPNCBMCL LMMICKKKMFH) { }
+
+	// RVA: 0x38871C0 Offset: 0x38871C0 VA: 0x38871C0
+	public static LKOEEILAPBN CDJAHHKBCHB(Vector3 LMMICKKKMFH) { }
+
+	// RVA: 0x3887588 Offset: 0x3887588 VA: 0x3887588
+	public static Vector3 ODJMNNCOIIN(LKOEEILAPBN LMMICKKKMFH) { }
+
+	// RVA: 0x38875D4 Offset: 0x38875D4 VA: 0x38875D4
+	public static BNCGNAFIECG JAHKBCHKGFD(Vector3 LMMICKKKMFH) { }
+
+	// RVA: 0x3887698 Offset: 0x3887698 VA: 0x3887698
+	public static Vector3 MEKHKMIFNNE(BNCGNAFIECG LMMICKKKMFH) { }
+
+	// RVA: 0x38876B4 Offset: 0x38876B4 VA: 0x38876B4
+	public static MFIFPHKCDAB OOPBCCOPOMM(Vector3 LMMICKKKMFH) { }
+
+	// RVA: 0x3887A88 Offset: 0x3887A88 VA: 0x3887A88
+	public static Vector3 OJJLLKIPHLP(MFIFPHKCDAB LMMICKKKMFH) { }
+
+	// RVA: 0x3887AC4 Offset: 0x3887AC4 VA: 0x3887AC4
+	public static EIAKNGOKEOJ JJMPLOIKMAP(Quaternion LMMICKKKMFH) { }
+
+	// RVA: 0x3887F90 Offset: 0x3887F90 VA: 0x3887F90
+	public static Quaternion CHJMMOMMKGM(EIAKNGOKEOJ LMMICKKKMFH) { }
+
+	// RVA: 0x3887FC8 Offset: 0x3887FC8 VA: 0x3887FC8
+	public static Vector3 ANAAHOJCLKL(int MEKOIBDIFKI, int HEGFLPNHKKN, int IONPPNEOBIN) { }
+
+	// RVA: 0x3887FEC Offset: 0x3887FEC VA: 0x3887FEC
+	public static Quaternion FNKCLDFNJEH(int MEKOIBDIFKI, int HEGFLPNHKKN, int IONPPNEOBIN) { }
+
+	// RVA: 0x3888030 Offset: 0x3888030 VA: 0x3888030
+	public static short NOOMLFGBMEH(float LMMICKKKMFH) { }
+
+	// RVA: 0x388815C Offset: 0x388815C VA: 0x388815C
+	public static float LCBLLALJBBN(int LMMICKKKMFH) { }
+
+	// RVA: 0x3888170 Offset: 0x3888170 VA: 0x3888170
+	public static short OGMLLFNCPOG(bool LMMICKKKMFH) { }
+
+	// RVA: 0x3888174 Offset: 0x3888174 VA: 0x3888174
+	public static bool GJHPAMLAMJC(int LMMICKKKMFH) { }
+
+	// RVA: 0x3888180 Offset: 0x3888180 VA: 0x3888180
+	public static DHHBEHAGFLP KKFENPAMLAH(Player.FMMPPDGAMIJ HKFDKOHDDEG) { }
+
+	// RVA: 0x38881A4 Offset: 0x38881A4 VA: 0x38881A4
+	public static Player.FMMPPDGAMIJ ODEJGIPLKMO(DHHBEHAGFLP HKFDKOHDDEG) { }
+
+	// RVA: 0x38881C8 Offset: 0x38881C8 VA: 0x38881C8
+	public static JKLBHBEFFAI OOIPNMNOJDL(Player GMDLNNBJEIN) { }
+
+	// RVA: 0x38881E0 Offset: 0x38881E0 VA: 0x38881E0
+	public void .ctor() { }
+}

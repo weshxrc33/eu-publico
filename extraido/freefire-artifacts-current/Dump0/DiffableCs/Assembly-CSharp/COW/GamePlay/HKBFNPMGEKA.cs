@@ -1,0 +1,78 @@
+// Dll : Assembly-CSharp.dll
+// Namespace: COW.GamePlay
+internal class HKBFNPMGEKA // TypeDefIndex: 34689
+{
+
+	// Fields
+	private uint HACMFHPJAID; // 0x10
+	private uint LLIIEPCCOCM; // 0x14
+	private uint HCJNGHKOPOP; // 0x18
+	private uint FEENNDBBFPA; // 0x1C
+	private Dictionary<uint, AFPFDFHMEON> LEOAKIKDGBK; // 0x20
+	private Dictionary<uint, LIJHHFMOMGG> IKKJGLABONM; // 0x28
+
+	// Properties
+	public uint AGHAIAKAHHM { get; }
+	public uint BIJPCIGJALB { get; }
+	public uint CLHCAMKLMJI { get; }
+	public uint CMCLBCDFJPD { get; }
+
+	// Methods
+
+	// RVA: 0x5FAF854 Offset: 0x5FAF854 VA: 0x5FAF854
+	public uint CFKNFJPDMNB() { }
+
+	// RVA: 0x5FAF8AC Offset: 0x5FAF8AC VA: 0x5FAF8AC
+	public uint HNJDLAEAFBA() { }
+
+	// RVA: 0x5FAF904 Offset: 0x5FAF904 VA: 0x5FAF904
+	public uint NCAFIJCAIEH() { }
+
+	// RVA: 0x5FAF95C Offset: 0x5FAF95C VA: 0x5FAF95C
+	public uint GBNCOGHJDOI() { }
+
+	// RVA: 0x5FAF9B4 Offset: 0x5FAF9B4 VA: 0x5FAF9B4
+	private LIJHHFMOMGG BDNAOJIAAAL(BNANMPILCJL EAGECFPGCCI) { }
+
+	// RVA: 0x5FAFBCC Offset: 0x5FAFBCC VA: 0x5FAFBCC
+	private AFPFDFHMEON LLAIFJMCMNK(JJJOIINFGHO EAGECFPGCCI) { }
+
+	// RVA: 0x5FAFC8C Offset: 0x5FAFC8C VA: 0x5FAFC8C
+	public void KDFBBPDHKAA(CHJKBOPPHEA EAGECFPGCCI) { }
+
+	// RVA: 0x5FB00F0 Offset: 0x5FB00F0 VA: 0x5FB00F0
+	public void PBFPPNCHMHG(ABNDMMNKJOC EAGECFPGCCI) { }
+
+	// RVA: 0x5FB0258 Offset: 0x5FB0258 VA: 0x5FB0258
+	public void AFPEJAJEEBN(IHMLNPJDPDC EAGECFPGCCI) { }
+
+	// RVA: 0x5FB0324 Offset: 0x5FB0324 VA: 0x5FB0324
+	public void BGKJHPHEBOH(ALEDNPJMEGF EAGECFPGCCI) { }
+
+	// RVA: 0x5FB0004 Offset: 0x5FB0004 VA: 0x5FB0004
+	private void AKAFDOCABAK(uint IEPGPENAKME) { }
+
+	// RVA: 0x5FAFF0C Offset: 0x5FAFF0C VA: 0x5FAFF0C
+	public void NKPFOONGHLF(uint HPNDPNOFMPL) { }
+
+	// RVA: 0x5FB038C Offset: 0x5FB038C VA: 0x5FB038C
+	public uint CLFKMHHADGD(uint HPNDPNOFMPL) { }
+
+	// RVA: 0x5FB0464 Offset: 0x5FB0464 VA: 0x5FB0464
+	public uint AGBEHADJDME(uint HPNDPNOFMPL) { }
+
+	// RVA: 0x5FB053C Offset: 0x5FB053C VA: 0x5FB053C
+	public uint HEDHCEJOJBH(uint HPNDPNOFMPL) { }
+
+	// RVA: 0x5FB05A0 Offset: 0x5FB05A0 VA: 0x5FB05A0
+	public uint DGAJPANNMEO(uint HPNDPNOFMPL) { }
+
+	// RVA: 0x5FB0678 Offset: 0x5FB0678 VA: 0x5FB0678
+	public LIJHHFMOMGG BLELGCJKHMC(uint HPNDPNOFMPL) { }
+
+	// RVA: 0x5FB0758 Offset: 0x5FB0758 VA: 0x5FB0758
+	public bool IGDNKJLKCNG(uint OJBNDGLLIHP, uint HPNDPNOFMPL) { }
+
+	// RVA: 0x5FB0868 Offset: 0x5FB0868 VA: 0x5FB0868
+	public void .ctor() { }
+}

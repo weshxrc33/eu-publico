@@ -1,1 +1,9 @@
 Eu.tar(1).gz filter=lfs diff=lfs merge=lfs -text
+extraido/freefire-artifacts-current/UnityFramework-testcodepatch filter=lfs diff=lfs merge=lfs -text
+extraido/freefire-artifacts-current/Dump0/dump.cs filter=lfs diff=lfs merge=lfs -text
+extraido/freefire-artifacts-current/Dump0/script.json filter=lfs diff=lfs merge=lfs -text
+extraido/freefire-artifacts-current/Dump0/il2cpp-functions.h filter=lfs diff=lfs merge=lfs -text
+extraido/freefire-artifacts-current/Dump0/il2cpp.h filter=lfs diff=lfs merge=lfs -text
+extraido/freefire-artifacts-current/Dump0/generics_dump.txt filter=lfs diff=lfs merge=lfs -text
+extraido/freefire-artifacts-current/Dump0/cpp_project/appdata/il2cpp-functions.h filter=lfs diff=lfs merge=lfs -text
+extraido/freefire-artifacts-current/Dump0/DummyDll/Assembly-CSharp.dll filter=lfs diff=lfs merge=lfs -text
